@@ -61,9 +61,8 @@ def load_css():
 
     css_path = Path(__file__).parent / "styles.css"
 
-    st.markdown(
-        f"<style>{css_path.read_text(encoding='utf-8')}</style>",
-        unsafe_allow_html=True
+    st.html(
+        f"<style>{css_path.read_text(encoding='utf-8')}</style>"
     )
 
 
@@ -73,7 +72,7 @@ def load_css():
 
 def brand_header():
 
-    st.markdown(
+    st.html(
         """
         <div class="brand-header">
 
@@ -174,8 +173,7 @@ def brand_header():
             </div>
 
         </div>
-        """,
-        unsafe_allow_html=True
+        """
     )
 
 
@@ -185,7 +183,7 @@ def brand_header():
 
 def page_header(chapter, title, description):
 
-    st.markdown(
+    st.html(
         f"""
         <div class="hero">
 
@@ -202,8 +200,7 @@ def page_header(chapter, title, description):
             </div>
 
         </div>
-        """,
-        unsafe_allow_html=True
+        """
     )
 
 
@@ -213,7 +210,7 @@ def page_header(chapter, title, description):
 
 def kpi_card(label, value, caption=""):
 
-    st.markdown(
+    st.html(
         f"""
         <div class="kpi-card">
 
@@ -230,8 +227,7 @@ def kpi_card(label, value, caption=""):
             </div>
 
         </div>
-        """,
-        unsafe_allow_html=True
+        """
     )
 
 
@@ -256,7 +252,7 @@ def kpi_row(metrics):
 
 def section_header(number, title, question):
 
-    st.markdown(
+    st.html(
         f"""
         <div class="section-header">
 
@@ -273,8 +269,7 @@ def section_header(number, title, question):
             </div>
 
         </div>
-        """,
-        unsafe_allow_html=True
+        """
     )
 
 
@@ -282,8 +277,12 @@ def section_header(number, title, question):
 # 07. KEY FINDING & BUSINESS IMPLICATION
 # ==========================================
 
-def key_finding(number, title, description,
-                implication=""):
+def key_finding(
+    number,
+    title,
+    description,
+    implication=""
+):
 
     implication_html = ""
 
@@ -296,7 +295,7 @@ def key_finding(number, title, description,
         </div>
         """
 
-    st.markdown(
+    st.html(
         f"""
         <div class="insight">
 
@@ -315,8 +314,7 @@ def key_finding(number, title, description,
             {implication_html}
 
         </div>
-        """,
-        unsafe_allow_html=True
+        """
     )
 
 
@@ -327,11 +325,13 @@ def key_finding(number, title, description,
 def style_chart(fig, height=380):
 
     fig.update_layout(
+
         template="plotly_white",
 
         height=height,
 
         paper_bgcolor=WHITE,
+
         plot_bgcolor=WHITE,
 
         colorway=COLORS,
@@ -415,6 +415,7 @@ def show_chart(fig, key, height=380):
 def show_map(fig, key, height=500):
 
     fig.update_layout(
+
         height=height,
 
         paper_bgcolor=WHITE,
@@ -472,7 +473,7 @@ def takeaways(items):
 
         with column:
 
-            st.markdown(
+            st.html(
                 f"""
                 <div style="
                     border-top:3px solid {TEAL};
@@ -501,8 +502,7 @@ def takeaways(items):
                     </div>
 
                 </div>
-                """,
-                unsafe_allow_html=True
+                """
             )
 
 
@@ -512,7 +512,7 @@ def takeaways(items):
 
 def footer():
 
-    st.markdown(
+    st.html(
         """
         <div class="move-footer">
 
@@ -535,6 +535,5 @@ def footer():
             Enterprise Analytics Research Project
 
         </div>
-        """,
-        unsafe_allow_html=True
+        """
     )
