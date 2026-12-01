@@ -1,539 +1,59 @@
-# ==========================================
-# MOVE — BEYOND THE RIDE
-# Premium Editorial Analytics
-# Reusable Dashboard Components
-# ==========================================
-
+"""Shared layout and Plotly theme for MOVE."""
+from contextlib import contextmanager
+from html import escape
+from pathlib import Path
 import streamlit as st
 
-from pathlib import Path
-from html import escape
-
-
-# ==========================================
-# 01. DESIGN SYSTEM
-# ==========================================
-
-NAVY = "#142E3D"
-TEAL = "#267C89"
-SAGE = "#78A99B"
-AMBER = "#D8AA64"
-CORAL = "#CA796D"
-SLATE = "#64748B"
-BACKGROUND = "#F5F7FA"
-WHITE = "#FFFFFF"
-BORDER = "#E2E8F0"
-
-COLORS = [TEAL, NAVY, SAGE, AMBER, CORAL]
-
-QUADRANT_COLORS = {
-    "Critical Pressure": CORAL,
-    "Hidden Imbalance": AMBER,
-    "Stable Hub": SAGE,
-    "Low Pressure": SLATE
-}
-
-RIDER_COLORS = {
-    "member": TEAL,
-    "casual": AMBER
-}
-
-SIGNAL_COLORS = {
-    "Potential Surplus": SAGE,
-    "Potential Deficit": CORAL,
-    "Monitor": SLATE
-}
-
-MAP_COLOR_SCALE = [
-    [0.0, "#EDF5F5"],
-    [0.25, "#C4DEDD"],
-    [0.50, "#78A99B"],
-    [0.75, "#267C89"],
-    [1.0, "#142E3D"]
-]
-
-
-# ==========================================
-# 02. LOAD GLOBAL CSS
-# ==========================================
+NAVY='#142E3D'; TEAL='#267C89'; SAGE='#78A99B'; AMBER='#D8AA64'; CORAL='#CA796D'; SLATE='#64748B'; WHITE='#FFFFFF'; BORDER='#E2E8F0'
+QUADRANT_COLORS={'Critical Pressure':CORAL,'Hidden Imbalance':AMBER,'Stable Hub':TEAL,'Low Pressure':SLATE}
+RIDER_COLORS={'member':TEAL,'casual':NAVY}
+SIGNAL_COLORS={'Potential Surplus':TEAL,'Potential Deficit':CORAL,'Monitor':'#BCC8CD'}
+SCALE=[[0,'#EDF5F5'],[.25,'#C4DEDD'],[.5,SAGE],[.75,TEAL],[1,NAVY]]
 
 def load_css():
-
-    css_path = Path(__file__).parent / "styles.css"
-
-    st.html(
-        f"<style>{css_path.read_text(encoding='utf-8')}</style>"
-    )
-
-
-# ==========================================
-# 03. BRAND HEADER
-# ==========================================
-
-def brand_header():
-
-    st.html(
-        """
-        <div class="brand-header">
-
-            <div style="
-                display:flex;
-                justify-content:space-between;
-                align-items:center;
-                flex-wrap:wrap;
-                gap:12px;
-            ">
-
-                <div class="brand-name">
-                    M<span class="brand-accent">O</span>VE.
-                </div>
-
-                <div style="
-                    color:#B5D4DA;
-                    font-size:12px;
-                    letter-spacing:1px;
-                ">
-                    CHICAGO / 2025
-                </div>
-
-            </div>
-
-            <div class="brand-subtitle">
-                MOBILITY OPTIMIZATION & VISUAL EXPLORER
-            </div>
-
-            <div style="
-                border-top:1px solid #45616E;
-                margin-top:22px;
-                padding-top:24px;
-            ">
-
-                <div style="
-                    color:#78A99B;
-                    font-size:11px;
-                    font-weight:600;
-                    letter-spacing:2px;
-                    margin-bottom:12px;
-                ">
-                    URBAN MOBILITY INTELLIGENCE
-                </div>
-
-                <div style="
-                    color:#FFFFFF;
-                    font-size:clamp(28px,4vw,42px);
-                    font-weight:800;
-                    letter-spacing:-1.5px;
-                    line-height:1.2;
-                ">
-                    Beyond the Ride.
-                </div>
-
-                <div style="
-                    color:#FFFFFF;
-                    font-size:21px;
-                    font-weight:500;
-                    margin-top:12px;
-                    line-height:1.5;
-                ">
-                    Uncovering Hidden Imbalances
-                    in Chicago's Urban Mobility
-                </div>
-
-                <div style="
-                    color:#B5D4DA;
-                    font-size:14px;
-                    line-height:1.7;
-                    margin-top:12px;
-                    max-width:850px;
-                ">
-                    Discover mobility patterns,
-                    anticipate bike flows, and transform
-                    insights into smarter operational
-                    decisions.
-                </div>
-
-            </div>
-
-            <div style="
-                border-top:1px solid #45616E;
-                margin-top:24px;
-                padding-top:16px;
-                display:flex;
-                justify-content:space-between;
-                flex-wrap:wrap;
-                gap:8px;
-                color:#B5D4DA;
-                font-size:11px;
-            ">
-
-                <span>Powered by Divvy Trip Data</span>
-
-                <span>January — December 2025</span>
-
-            </div>
-
-        </div>
-        """
-    )
-
-
-# ==========================================
-# 04. PAGE HEADER
-# ==========================================
-
-def page_header(chapter, title, description):
-
-    st.html(
-        f"""
-        <div class="hero">
-
-            <div class="eyebrow">
-                {escape(chapter)}
-            </div>
-
-            <div class="hero-title">
-                {escape(title)}
-            </div>
-
-            <div class="hero-description">
-                {escape(description)}
-            </div>
-
-        </div>
-        """
-    )
-
-
-# ==========================================
-# 05. KPI CARDS
-# ==========================================
-
-def kpi_card(label, value, caption=""):
-
-    st.html(
-        f"""
-        <div class="kpi-card">
-
-            <div class="kpi-label">
-                {escape(str(label))}
-            </div>
-
-            <div class="kpi-value">
-                {escape(str(value))}
-            </div>
-
-            <div class="kpi-caption">
-                {escape(str(caption))}
-            </div>
-
-        </div>
-        """
-    )
-
-
-def kpi_row(metrics):
-
-    columns = st.columns(len(metrics))
-
-    for column, metric in zip(columns, metrics):
-
-        with column:
-
-            kpi_card(
-                metric["label"],
-                metric["value"],
-                metric.get("caption", "")
-            )
-
-
-# ==========================================
-# 06. SECTION HEADER
-# ==========================================
-
-def section_header(number, title, question):
-
-    st.html(
-        f"""
-        <div class="section-header">
-
-            <div class="section-number">
-                {escape(number)}
-            </div>
-
-            <div class="section-title">
-                {escape(title)}
-            </div>
-
-            <div class="section-description">
-                {escape(question)}
-            </div>
-
-        </div>
-        """
-    )
-
-
-# ==========================================
-# 07. KEY FINDING & BUSINESS IMPLICATION
-# ==========================================
-
-def key_finding(
-    number,
-    title,
-    description,
-    implication=""
-):
-
-    implication_html = ""
-
-    if implication:
-
-        implication_html = f"""
-        <div class="business-implication">
-            <b>Business implication:</b>
-            {escape(implication)}
-        </div>
-        """
-
-    st.html(
-        f"""
-        <div class="insight">
-
-            <div class="insight-label">
-                KEY FINDING / {escape(str(number))}
-            </div>
-
-            <div class="insight-title">
-                {escape(title)}
-            </div>
-
-            <div class="insight-description">
-                {escape(description)}
-            </div>
-
-            {implication_html}
-
-        </div>
-        """
-    )
-
-
-# ==========================================
-# 08. GLOBAL CHART THEME
-# ==========================================
-
-def style_chart(fig, height=380):
-
-    fig.update_layout(
-
-        template="plotly_white",
-
-        height=height,
-
-        paper_bgcolor=WHITE,
-
-        plot_bgcolor=WHITE,
-
-        colorway=COLORS,
-
-        font=dict(
-            family="Inter, Arial, sans-serif",
-            size=12,
-            color=NAVY
-        ),
-
-        title=dict(
-            font=dict(
-                size=17,
-                color=NAVY
-            ),
-            x=0.02,
-            xanchor="left"
-        ),
-
-        margin=dict(
-            l=45,
-            r=25,
-            t=60,
-            b=55
-        ),
-
-        legend=dict(
-            orientation="h",
-            y=-0.18,
-            x=0,
-            font=dict(size=11)
-        ),
-
-        hoverlabel=dict(
-            bgcolor=NAVY,
-            font_color=WHITE,
-            font_size=12
-        )
-    )
-
-    fig.update_xaxes(
-        showgrid=False,
-        linecolor=BORDER,
-        zeroline=False,
-        automargin=True
-    )
-
-    fig.update_yaxes(
-        gridcolor=BORDER,
-        zeroline=False,
-        automargin=True
-    )
-
-    return fig
-
-
-# ==========================================
-# 09. DISPLAY INTERACTIVE CHART
-# ==========================================
-
-def show_chart(fig, key, height=380):
-
-    fig = style_chart(fig, height)
-
-    st.plotly_chart(
-        fig,
-        width="stretch",
-        theme=None,
-        key=key,
-        config={
-            "displaylogo": False,
-            "responsive": True
-        }
-    )
-
-
-# ==========================================
-# 10. DISPLAY INTERACTIVE MAP
-# ==========================================
-
-def show_map(fig, key, height=500):
-
-    fig.update_layout(
-
-        height=height,
-
-        paper_bgcolor=WHITE,
-
-        font=dict(
-            family="Inter, Arial, sans-serif",
-            color=NAVY,
-            size=12
-        ),
-
-        margin=dict(
-            l=0,
-            r=0,
-            t=45,
-            b=20
-        ),
-
-        title=dict(
-            x=0.02,
-            font=dict(size=17)
-        ),
-
-        hoverlabel=dict(
-            bgcolor=NAVY,
-            font_color=WHITE
-        )
-    )
-
-    st.plotly_chart(
-        fig,
-        width="stretch",
-        theme=None,
-        key=key,
-        config={
-            "displaylogo": False,
-            "responsive": True,
-            "scrollZoom": True
-        }
-    )
-
-
-# ==========================================
-# 11. PAGE TAKEAWAYS
-# ==========================================
+    st.html('<style>'+Path(__file__).with_name('styles.css').read_text(encoding='utf-8')+'</style>')
+
+def navigation():
+    with st.container(key='move_top'):
+        brand, nav = st.columns([2,3],vertical_alignment='center')
+        with brand:
+            st.html('<div class="move-brand"><div class="move-wordmark">M<span>O</span>VE.</div><div class="move-brand-sub">Mobility Optimization<br>&amp; Visual Explorer</div></div>')
+        with nav:
+            page=st.segmented_control('Navigation',['Overview','Mobility Intelligence','Solution Mapping'],default='Overview',label_visibility='collapsed',key='move_nav',width='stretch')
+    return page or 'Overview'
+
+def page_header(title,subtitle,period):
+    st.html(f'<div class="move-page"><div><h1>{escape(title)}</h1><p>{escape(subtitle)}</p></div><div class="move-period">{escape(period)}</div></div>')
+
+def kpis(items):
+    for col,(label,value,note) in zip(st.columns(len(items),gap='small'),items):
+        with col:
+            st.html(f'<div class="move-kpi"><div class="move-kpi-label">{escape(str(label))}</div><div class="move-kpi-value">{escape(str(value))}</div><div class="move-kpi-note">{escape(str(note))}</div></div>')
+
+@contextmanager
+def panel(key,number,title,question=''):
+    with st.container(border=True,key=f'move_panel_{key}'):
+        st.html(f'<div class="move-panel-header"><span class="move-index">{escape(str(number))}</span><div><div class="move-panel-title">{escape(title)}</div><div class="move-question">{escape(question)}</div></div></div>')
+        yield
+
+def insight(finding, implication=''):
+    extra=f'<div class="implication"><b>Operational implication:</b> {escape(implication)}</div>' if implication else ''
+    st.html(f'<div class="move-insight"><strong>Key finding</strong><br>{escape(finding)}{extra}</div>')
 
 def takeaways(items):
+    for title,desc in items:
+        st.html(f'<div class="move-takeaway"><b>{escape(title)}</b><br>{escape(desc)}</div>')
 
-    st.divider()
+def strategy(title,stats,desc,color):
+    st.html(f'<div class="move-strategy"><span style="width:4px;border-radius:3px;background:{color};flex-shrink:0"></span><div><b>{escape(title)}</b><div class="move-strategy-stat">{escape(stats)}</div>{escape(desc)}</div></div>')
 
-    st.markdown("### Key Takeaways")
-
-    columns = st.columns(len(items))
-
-    for column, item in zip(columns, items):
-
-        with column:
-
-            st.html(
-                f"""
-                <div style="
-                    border-top:3px solid {TEAL};
-                    background:{WHITE};
-                    padding:20px;
-                    border-radius:8px;
-                    min-height:140px;
-                    box-sizing:border-box;
-                ">
-
-                    <div style="
-                        color:{NAVY};
-                        font-size:17px;
-                        font-weight:700;
-                        margin-bottom:10px;
-                    ">
-                        {escape(item["title"])}
-                    </div>
-
-                    <div style="
-                        color:{SLATE};
-                        font-size:13px;
-                        line-height:1.7;
-                    ">
-                        {escape(item["description"])}
-                    </div>
-
-                </div>
-                """
-            )
-
-
-# ==========================================
-# 12. DASHBOARD FOOTER
-# ==========================================
+def chart(fig,key,title=None,height=260,map_chart=False):
+    fig.update_layout(template='plotly_white',height=height,paper_bgcolor=WHITE,plot_bgcolor=WHITE,font=dict(family='Inter, Arial, sans-serif',size=11,color=NAVY),colorway=[TEAL,NAVY,SAGE,AMBER,CORAL],margin=dict(l=6 if map_chart else 36,r=6 if map_chart else 15,t=38,b=8 if map_chart else 42),title=dict(text=title or '',font=dict(size=13,color=NAVY),x=.02,xanchor='left'),legend=dict(orientation='h',y=-.18 if not map_chart else 0,x=0,font=dict(size=10),bgcolor='rgba(255,255,255,.85)'),hoverlabel=dict(bgcolor=NAVY,font_color=WHITE,font_size=11))
+    if not map_chart:
+        fig.update_xaxes(showgrid=False,automargin=True,zeroline=False)
+        fig.update_yaxes(gridcolor=BORDER,automargin=True,zeroline=False)
+    st.plotly_chart(fig,width='stretch',theme=None,key=key,config={'displaylogo':False,'responsive':True,'scrollZoom':False})
 
 def footer():
-
-    st.html(
-        """
-        <div class="move-footer">
-
-            <div class="footer-title">
-                MOVE — Smarter Mobility.
-                Better Decisions.
-            </div>
-
-            Beyond the Ride:
-            Uncovering Hidden Imbalances
-            in Chicago's Urban Mobility.
-
-            <br>
-
-            Data Sources: Divvy Trip Data 2025
-            & Chicago Community Areas.
-
-            <br>
-
-            Enterprise Analytics Research Project
-
-        </div>
-        """
-    )
+    st.html('<div class="move-footer"><b>MOVE — Smarter Mobility. Better Decisions.</b><span>Academic research · Divvy trip data 2025 · Chicago Community Areas</span></div>')
+    st.caption('Historical analysis, not live inventory. Predictions and simulations are decision-support estimates. Data: [Divvy System Data](https://divvybikes.com/system-data) · [Divvy Data License](https://divvybikes.com/data-license-agreement) · [Chicago Data Portal](https://data.cityofchicago.org/).')
