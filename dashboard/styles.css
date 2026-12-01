@@ -1,330 +1,42 @@
-/* =========================================
-   MOVE — BEYOND THE RIDE
-   Global Dashboard Design System
-   ========================================= */
-
+/* MOVE | Landscape analytics dashboard */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
-
-/* 01. COLOR PALETTE */
-
-:root {
-    --navy: #142E3D;
-    --teal: #267C89;
-    --sage: #78A99B;
-    --amber: #D8AA64;
-    --coral: #CA796D;
-    --slate: #64748B;
-    --background: #F5F7FA;
-    --white: #FFFFFF;
-    --border: #E2E8F0;
-}
-
-/* 02. GLOBAL LAYOUT */
-
-.stApp {
-    background-color: var(--background);
-    color: var(--navy);
-    font-family: 'Inter', sans-serif;
-}
-
-html, body, [data-testid="stAppViewContainer"] {
-    font-family: 'Inter', sans-serif;
-}
-
-[data-testid="stMainBlockContainer"],
-.block-container {
-    max-width: 1440px;
-    padding: 2rem 3rem 3rem;
-}
-
-/* 03. TYPOGRAPHY */
-
-h1, h2, h3, h4 {
-    font-family: 'Inter', sans-serif;
-    color: var(--navy);
-    letter-spacing: -0.035em;
-}
-
-h1 {
-    font-size: 42px;
-    font-weight: 800;
-}
-
-h2 {
-    font-size: 27px;
-    font-weight: 700;
-}
-
-h3 {
-    font-size: 19px;
-    font-weight: 600;
-}
-
-p {
-    line-height: 1.7;
-}
-
-small {
-    color: var(--slate);
-}
-
-/* 04. BRAND HEADER */
-
-.brand-header {
-    background: var(--navy);
-    border-radius: 12px;
-    padding: 28px 32px;
-    margin-bottom: 20px;
-}
-
-.brand-name {
-    color: var(--white);
-    font-size: 30px;
-    font-weight: 800;
-    letter-spacing: 3px;
-}
-
-.brand-accent {
-    color: var(--sage);
-}
-
-.brand-subtitle {
-    color: #B5D4DA;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 1.5px;
-    margin-top: 5px;
-}
-
-/* 05. HERO SECTION */
-
-.hero {
-    padding: 28px 0 24px;
-}
-
-.eyebrow {
-    font-size: 11px;
-    font-weight: 700;
-    color: var(--teal);
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    margin-bottom: 12px;
-}
-
-.hero-title {
-    font-size: clamp(30px, 4vw, 44px);
-    font-weight: 800;
-    color: var(--navy);
-    letter-spacing: -2px;
-    line-height: 1.15;
-    margin-bottom: 14px;
-}
-
-.hero-description {
-    font-size: 15px;
-    color: var(--slate);
-    line-height: 1.7;
-    max-width: 850px;
-}
-
-/* 06. KPI CARDS */
-
-.kpi-card {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 22px 24px;
-    min-height: 150px;
-    box-sizing: border-box;
-    height: 100%;
-}
-
-.kpi-label {
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--slate);
-    margin-bottom: 12px;
-}
-
-.kpi-value {
-    font-size: 36px;
-    font-weight: 800;
-    color: var(--navy);
-    letter-spacing: -1.5px;
-    line-height: 1.2;
-    margin-bottom: 8px;
-}
-
-.kpi-caption {
-    color: var(--slate);
-    font-size: 12px;
-    line-height: 1.5;
-}
-
-/* 07. ANALYTICAL SECTIONS */
-
-.section-header {
-    margin-top: 36px;
-    margin-bottom: 20px;
-}
-
-.section-number {
-    font-size: 11px;
-    font-weight: 700;
-    color: var(--teal);
-    letter-spacing: 1.8px;
-    text-transform: uppercase;
-    margin-bottom: 8px;
-}
-
-.section-title {
-    font-size: 27px;
-    font-weight: 700;
-    color: var(--navy);
-    letter-spacing: -0.8px;
-    margin-bottom: 8px;
-}
-
-.section-description {
-    font-size: 14px;
-    color: var(--slate);
-    line-height: 1.6;
-}
-
-/* 08. CHART CONTAINERS */
-
-[data-testid="stPlotlyChart"] {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 12px;
-    overflow: hidden;
-    box-sizing: border-box;
-}
-
-/* 09. KEY QUESTION */
-
-.key-question {
-    font-size: 14px;
-    font-weight: 500;
-    color: var(--teal);
-    margin: 10px 0 20px;
-}
-
-/* 10. KEY FINDINGS */
-
-.insight {
-    border-left: 3px solid var(--teal);
-    padding: 12px 20px;
-    margin: 22px 0 36px;
-}
-
-.insight-label {
-    color: var(--teal);
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    margin-bottom: 10px;
-}
-
-.insight-title {
-    color: var(--navy);
-    font-size: 21px;
-    font-weight: 700;
-    margin-bottom: 10px;
-}
-
-.insight-description {
-    color: var(--navy);
-    font-size: 14px;
-    line-height: 1.7;
-}
-
-.business-implication {
-    color: var(--slate);
-    font-size: 13px;
-    line-height: 1.7;
-    margin-top: 12px;
-}
-
-/* 11. INTERACTIVE CONTROLS */
-
-.stButton > button {
-    border-radius: 8px;
-    font-weight: 600;
-    min-height: 42px;
-    transition: background-color 0.15s ease;
-}
-
-.stButton > button:hover {
-    border-color: var(--teal);
-    color: var(--teal);
-}
-
-.st-key-move_nav [role="radiogroup"] {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 10px 16px;
-    gap: 24px;
-    flex-wrap: wrap;
-}
-
-/* 12. TABLES */
-
-[data-testid="stDataFrame"] {
-    border-radius: 10px;
-    overflow: hidden;
-}
-
-/* 13. DIVIDERS */
-
-hr {
-    border: none;
-    border-top: 1px solid var(--border);
-    margin: 28px 0;
-}
-
-/* 14. FOOTER */
-
-.move-footer {
-    border-top: 1px solid var(--border);
-    margin-top: 48px;
-    padding-top: 24px;
-    padding-bottom: 12px;
-    color: var(--slate);
-    font-size: 12px;
-    line-height: 1.8;
-}
-
-.footer-title {
-    font-size: 15px;
-    font-weight: 700;
-    color: var(--navy);
-    margin-bottom: 5px;
-}
-
-/* 15. RESPONSIVE LAYOUT */
-
-@media (max-width: 768px) {
-    [data-testid="stMainBlockContainer"],
-    .block-container {
-        padding: 1.5rem 1rem;
-    }
-
-    .hero-title {
-        font-size: 30px;
-    }
-
-    .kpi-value {
-        font-size: 28px;
-    }
-
-    .brand-header {
-        padding: 20px;
-    }
-
-    .section-title {
-        font-size: 23px;
-    }
-}
+:root{--navy:#142E3D;--teal:#267C89;--sage:#78A99B;--amber:#D8AA64;--coral:#CA796D;--slate:#64748B;--bg:#F5F7FA;--line:#E2E8F0;--white:#FFFFFF}
+.stApp{background:var(--bg);color:var(--navy)}
+html,body,[data-testid="stAppViewContainer"], [data-testid="stMarkdownContainer"]{font-family:Inter,Arial,sans-serif}
+[data-testid="stMainBlockContainer"],.block-container{max-width:1750px;padding:3.5rem 2rem 1.5rem}
+[data-testid="stVerticalBlock"]{gap:.65rem}
+.st-key-move_top{background:var(--navy);padding:12px 20px;border-radius:9px;color:white}
+.st-key-move_top [data-testid="stHorizontalBlock"]{align-items:center}
+.move-brand{display:flex;align-items:center;gap:12px;min-height:48px;color:white}
+.move-wordmark{font-size:26px;font-weight:800;letter-spacing:2px;line-height:1;white-space:nowrap}
+.move-wordmark span{color:var(--sage)}
+.move-brand-sub{font-size:11px;line-height:1.4;color:#C8DFE3;font-weight:500;max-width:175px}
+.st-key-move_nav button{background:#203D4D!important;color:#E4EFF2!important;border:1px solid #385767!important;border-radius:6px!important;font-size:13px;font-weight:600;min-height:38px}
+.st-key-move_nav button[aria-pressed="true"],.st-key-move_nav button[aria-selected="true"]{background:#267C89!important;color:white!important;border-color:#78A99B!important}
+.st-key-move_nav button:hover{border-color:#78A99B!important}
+.move-page{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 2px 4px}
+.move-page h1{font-size:clamp(21px,2.2vw,29px);margin:0 0 4px;letter-spacing:-.7px;font-weight:750;color:var(--navy);line-height:1.2}
+.move-page p{margin:0;font-size:12px;color:var(--slate)}
+.move-period{font-size:11px;font-weight:600;white-space:nowrap;color:var(--teal);background:#EAF3F3;padding:6px 10px;border-radius:5px}
+.move-kpi{border:1px solid var(--line);border-top:3px solid var(--teal);background:white;border-radius:8px;padding:14px 16px;min-height:108px;box-sizing:border-box}
+.move-kpi-label{font-size:12px;font-weight:600;color:var(--slate)}
+.move-kpi-value{font-size:clamp(23px,2.2vw,32px);font-weight:750;letter-spacing:-.7px;color:var(--navy);line-height:1.3;margin:3px 0}
+.move-kpi-note{font-size:10.5px;line-height:1.4;color:var(--slate)}
+[class*="st-key-move_panel_"]{background:white;border-color:var(--line)!important;border-radius:9px!important}
+.move-panel-header{display:flex;gap:10px;align-items:flex-start;padding:2px 0 9px;border-bottom:1px solid var(--line)}
+.move-index{color:white;background:var(--teal);font-size:12px;font-weight:700;border-radius:5px;min-width:30px;text-align:center;padding:5px 4px}
+.move-panel-title{font-size:16px;font-weight:750;line-height:1.3;color:var(--navy)}
+.move-question{font-size:11.5px;color:var(--slate);margin-top:3px;line-height:1.4}
+.move-insight{border-left:3px solid var(--teal);background:#F0F6F6;border-radius:0 5px 5px 0;padding:9px 12px;font-size:12px;color:var(--navy);line-height:1.5;margin-top:2px}
+.move-insight strong{font-size:10px;color:var(--teal);text-transform:uppercase;letter-spacing:.6px}
+.move-insight .implication{font-size:11px;color:#465B66;margin-top:5px}
+.move-takeaway{padding:8px 0;border-bottom:1px solid var(--line);font-size:12px;line-height:1.5;color:var(--slate)}
+.move-takeaway b{color:var(--navy);font-size:13px}
+.move-strategy{display:flex;gap:11px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px;line-height:1.45}
+.move-strategy b{font-size:13px;color:var(--navy)}
+.move-strategy-stat{font-size:11px;font-weight:600;color:var(--teal)}
+.move-footer{padding:12px 16px;margin-top:9px;background:var(--navy);color:#D9E7E9;border-radius:7px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:11px}
+[data-testid="stCaptionContainer"] p{font-size:11px;color:var(--slate);line-height:1.5}
+[data-testid="stPlotlyChart"]{background:transparent;border:none;padding:0}
+[data-testid="stWidgetLabel"] p{font-size:12px;font-weight:600;color:var(--navy)}
+@media(max-width:900px){[data-testid="stMainBlockContainer"],.block-container{padding:3rem 1rem 1rem}.move-brand-sub{max-width:none}.move-kpi{min-height:92px;padding:10px}.st-key-move_top{padding:10px}}
