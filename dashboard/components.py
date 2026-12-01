@@ -15,11 +15,28 @@ def load_css():
 
 def navigation():
     with st.container(key='move_top'):
-        brand, nav = st.columns([2,3],vertical_alignment='center')
+        brand, nav = st.columns([2, 3], vertical_alignment='center')
+
         with brand:
-            st.html('<div class="move-brand"><div class="move-wordmark">M<span>O</span>VE.</div><div class="move-brand-sub">Mobility Optimization<br>&amp; Visual Explorer</div></div>')
+            st.html(
+                '<div class="move-brand">'
+                '<div class="move-wordmark">M<span>O</span>VE</div>'
+                '<div class="move-brand-sub">'
+                'Mobility Optimization &amp; Visual Explorer'
+                '</div>'
+                '</div>'
+            )
+
         with nav:
-            page=st.segmented_control('Navigation',['Overview','Mobility Intelligence','Solution Mapping'],default='Overview',label_visibility='collapsed',key='move_nav',width='stretch')
+            page = st.segmented_control(
+                'Navigation',
+                ['Overview', 'Mobility Intelligence', 'Solution Mapping'],
+                default='Overview',
+                label_visibility='collapsed',
+                key='move_nav',
+                width='stretch'
+            )
+
     return page or 'Overview'
 
 def page_header(title,subtitle,period):
