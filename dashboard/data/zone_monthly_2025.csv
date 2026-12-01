@@ -1,0 +1,921 @@
+start_month,origin_zone,total_trips
+1,Albany Park,289
+1,Archer Heights,50
+1,Armour Square,758
+1,Ashburn,32
+1,Auburn Gresham,19
+1,Austin,75
+1,Avalon Park,16
+1,Avondale,562
+1,Belmont Cragin,194
+1,Beverly,19
+1,Bridgeport,689
+1,Brighton Park,97
+1,Calumet Heights,2
+1,Chatham,46
+1,Chicago Lawn,47
+1,Clearing,1
+1,Douglas,1770
+1,Dunning,52
+1,East Garfield Park,111
+1,East Side,16
+1,Edgewater,1660
+1,Edison Park,3
+1,Englewood,63
+1,Forest Glen,32
+1,Fuller Park,31
+1,Gage Park,61
+1,Garfield Ridge,28
+1,Grand Boulevard,170
+1,Greater Grand Crossing,56
+1,Hegewisch,11
+1,Hermosa,186
+1,Humboldt Park,318
+1,Hyde Park,7480
+1,Irving Park,870
+1,Jefferson Park,82
+1,Kenwood,410
+1,Lake View,11375
+1,Lincoln Park,11151
+1,Lincoln Square,1904
+1,Logan Square,4218
+1,Loop,16180
+1,Lower West Side,1283
+1,Mckinley Park,141
+1,Montclare,11
+1,Morgan Park,8
+1,Mount Greenwood,15
+1,Near North Side,29407
+1,Near South Side,2327
+1,Near West Side,22957
+1,New City,86
+1,North Center,1491
+1,North Lawndale,96
+1,North Park,231
+1,Norwood Park,37
+1,Oakland,25
+1,Ohare,21
+1,Portage Park,211
+1,Pullman,17
+1,Riverdale,1
+1,Rogers Park,1243
+1,Roseland,31
+1,South Chicago,84
+1,South Deering,18
+1,South Lawndale,245
+1,South Shore,129
+1,Uptown,3573
+1,Washington Heights,11
+1,Washington Park,107
+1,West Elsdon,10
+1,West Englewood,20
+1,West Garfield Park,5
+1,West Lawn,34
+1,West Pullman,17
+1,West Ridge,517
+1,West Town,9801
+1,Woodlawn,1546
+2,Albany Park,335
+2,Archer Heights,86
+2,Armour Square,958
+2,Ashburn,20
+2,Auburn Gresham,12
+2,Austin,124
+2,Avalon Park,9
+2,Avondale,621
+2,Belmont Cragin,190
+2,Beverly,24
+2,Bridgeport,772
+2,Brighton Park,159
+2,Burnside,1
+2,Calumet Heights,5
+2,Chatham,35
+2,Chicago Lawn,50
+2,Clearing,2
+2,Douglas,1739
+2,Dunning,69
+2,East Garfield Park,118
+2,East Side,24
+2,Edgewater,1851
+2,Edison Park,16
+2,Englewood,54
+2,Forest Glen,37
+2,Fuller Park,32
+2,Gage Park,87
+2,Garfield Ridge,46
+2,Grand Boulevard,197
+2,Greater Grand Crossing,36
+2,Hegewisch,20
+2,Hermosa,187
+2,Humboldt Park,416
+2,Hyde Park,8509
+2,Irving Park,988
+2,Jefferson Park,89
+2,Kenwood,509
+2,Lake View,12340
+2,Lincoln Park,12698
+2,Lincoln Square,2267
+2,Logan Square,4785
+2,Loop,17082
+2,Lower West Side,1351
+2,Mckinley Park,137
+2,Montclare,22
+2,Morgan Park,10
+2,Mount Greenwood,9
+2,Near North Side,30761
+2,Near South Side,2691
+2,Near West Side,25471
+2,New City,103
+2,North Center,1857
+2,North Lawndale,105
+2,North Park,186
+2,Norwood Park,30
+2,Oakland,40
+2,Ohare,7
+2,Portage Park,179
+2,Pullman,10
+2,Riverdale,4
+2,Rogers Park,1401
+2,Roseland,38
+2,South Chicago,52
+2,South Deering,26
+2,South Lawndale,223
+2,South Shore,117
+2,Uptown,3885
+2,Washington Heights,16
+2,Washington Park,114
+2,West Elsdon,17
+2,West Englewood,26
+2,West Garfield Park,12
+2,West Lawn,40
+2,West Pullman,23
+2,West Ridge,557
+2,West Town,10843
+2,Woodlawn,1864
+3,Albany Park,776
+3,Archer Heights,114
+3,Armour Square,1673
+3,Ashburn,114
+3,Auburn Gresham,76
+3,Austin,379
+3,Avalon Park,17
+3,Avondale,1455
+3,Belmont Cragin,393
+3,Beverly,108
+3,Bridgeport,1262
+3,Brighton Park,220
+3,Burnside,5
+3,Calumet Heights,11
+3,Chatham,134
+3,Chicago Lawn,120
+3,Clearing,15
+3,Douglas,2751
+3,Dunning,129
+3,East Garfield Park,255
+3,East Side,64
+3,Edgewater,3942
+3,Edison Park,3
+3,Englewood,90
+3,Forest Glen,114
+3,Fuller Park,61
+3,Gage Park,131
+3,Garfield Ridge,67
+3,Grand Boulevard,401
+3,Greater Grand Crossing,99
+3,Hegewisch,30
+3,Hermosa,355
+3,Humboldt Park,795
+3,Hyde Park,11097
+3,Irving Park,2051
+3,Jefferson Park,247
+3,Kenwood,775
+3,Lake View,27538
+3,Lincoln Park,31538
+3,Lincoln Square,4483
+3,Logan Square,10504
+3,Loop,35026
+3,Lower West Side,2519
+3,Mckinley Park,312
+3,Montclare,45
+3,Morgan Park,25
+3,Mount Greenwood,23
+3,Near North Side,59599
+3,Near South Side,6930
+3,Near West Side,41225
+3,New City,195
+3,North Center,3910
+3,North Lawndale,223
+3,North Park,462
+3,Norwood Park,132
+3,Oakland,55
+3,Ohare,27
+3,Portage Park,401
+3,Pullman,21
+3,Riverdale,13
+3,Rogers Park,2646
+3,Roseland,73
+3,South Chicago,94
+3,South Deering,53
+3,South Lawndale,389
+3,South Shore,326
+3,Uptown,8813
+3,Washington Heights,33
+3,Washington Park,181
+3,West Elsdon,23
+3,West Englewood,67
+3,West Garfield Park,50
+3,West Lawn,75
+3,West Pullman,50
+3,West Ridge,1042
+3,West Town,23084
+3,Woodlawn,2550
+4,Albany Park,917
+4,Archer Heights,92
+4,Armour Square,2179
+4,Ashburn,102
+4,Auburn Gresham,137
+4,Austin,397
+4,Avalon Park,23
+4,Avondale,2089
+4,Belmont Cragin,595
+4,Beverly,97
+4,Bridgeport,1565
+4,Brighton Park,304
+4,Burnside,3
+4,Calumet Heights,26
+4,Chatham,169
+4,Chicago Lawn,141
+4,Clearing,8
+4,Douglas,3555
+4,Dunning,223
+4,East Garfield Park,340
+4,East Side,89
+4,Edgewater,4987
+4,Edison Park,21
+4,Englewood,183
+4,Forest Glen,182
+4,Fuller Park,103
+4,Gage Park,126
+4,Garfield Ridge,100
+4,Grand Boulevard,527
+4,Greater Grand Crossing,138
+4,Hegewisch,43
+4,Hermosa,410
+4,Humboldt Park,1056
+4,Hyde Park,17154
+4,Irving Park,2774
+4,Jefferson Park,354
+4,Kenwood,1009
+4,Lake View,36697
+4,Lincoln Park,38749
+4,Lincoln Square,5697
+4,Logan Square,12889
+4,Loop,42037
+4,Lower West Side,3076
+4,Mckinley Park,332
+4,Montclare,64
+4,Morgan Park,33
+4,Mount Greenwood,17
+4,Near North Side,69301
+4,Near South Side,9056
+4,Near West Side,49585
+4,New City,283
+4,North Center,5233
+4,North Lawndale,284
+4,North Park,633
+4,Norwood Park,232
+4,Oakland,109
+4,Ohare,47
+4,Portage Park,537
+4,Pullman,26
+4,Riverdale,7
+4,Rogers Park,3268
+4,Roseland,119
+4,South Chicago,126
+4,South Deering,52
+4,South Lawndale,490
+4,South Shore,367
+4,Uptown,11494
+4,Washington Heights,49
+4,Washington Park,310
+4,West Elsdon,35
+4,West Englewood,92
+4,West Garfield Park,47
+4,West Lawn,108
+4,West Pullman,41
+4,West Ridge,1430
+4,West Town,27079
+4,Woodlawn,3976
+5,Albany Park,1338
+5,Archer Heights,131
+5,Armour Square,2486
+5,Ashburn,124
+5,Auburn Gresham,153
+5,Austin,564
+5,Avalon Park,31
+5,Avondale,2803
+5,Belmont Cragin,622
+5,Beverly,166
+5,Bridgeport,1928
+5,Brighton Park,343
+5,Burnside,6
+5,Calumet Heights,20
+5,Chatham,175
+5,Chicago Lawn,235
+5,Clearing,16
+5,Douglas,3827
+5,Dunning,230
+5,East Garfield Park,436
+5,East Side,130
+5,Edgewater,7289
+5,Edison Park,34
+5,Englewood,192
+5,Forest Glen,195
+5,Fuller Park,118
+5,Gage Park,200
+5,Garfield Ridge,109
+5,Grand Boulevard,574
+5,Greater Grand Crossing,205
+5,Hegewisch,35
+5,Hermosa,527
+5,Humboldt Park,1258
+5,Hyde Park,19008
+5,Irving Park,3456
+5,Jefferson Park,459
+5,Kenwood,1246
+5,Lake View,52479
+5,Lincoln Park,57840
+5,Lincoln Square,7672
+5,Logan Square,18010
+5,Loop,59540
+5,Lower West Side,3897
+5,Mckinley Park,429
+5,Montclare,42
+5,Morgan Park,79
+5,Mount Greenwood,27
+5,Near North Side,97674
+5,Near South Side,14161
+5,Near West Side,56157
+5,New City,369
+5,North Center,7480
+5,North Lawndale,347
+5,North Park,839
+5,Norwood Park,230
+5,Oakland,151
+5,Ohare,62
+5,Portage Park,696
+5,Pullman,44
+5,Riverdale,2
+5,Rogers Park,4174
+5,Roseland,213
+5,South Chicago,197
+5,South Deering,70
+5,South Lawndale,623
+5,South Shore,454
+5,Uptown,16681
+5,Washington Heights,86
+5,Washington Park,328
+5,West Elsdon,51
+5,West Englewood,106
+5,West Garfield Park,78
+5,West Lawn,153
+5,West Pullman,65
+5,West Ridge,1749
+5,West Town,36130
+5,Woodlawn,4274
+6,Albany Park,1556
+6,Archer Heights,147
+6,Armour Square,3456
+6,Ashburn,178
+6,Auburn Gresham,174
+6,Austin,635
+6,Avalon Park,73
+6,Avondale,3548
+6,Belmont Cragin,719
+6,Beverly,162
+6,Bridgeport,2523
+6,Brighton Park,380
+6,Burnside,8
+6,Calumet Heights,29
+6,Chatham,199
+6,Chicago Lawn,235
+6,Clearing,28
+6,Douglas,4924
+6,Dunning,341
+6,East Garfield Park,801
+6,East Side,150
+6,Edgewater,11523
+6,Edison Park,66
+6,Englewood,217
+6,Forest Glen,281
+6,Fuller Park,115
+6,Gage Park,243
+6,Garfield Ridge,166
+6,Grand Boulevard,779
+6,Greater Grand Crossing,198
+6,Hegewisch,62
+6,Hermosa,657
+6,Humboldt Park,1743
+6,Hyde Park,13462
+6,Irving Park,4677
+6,Jefferson Park,602
+6,Kenwood,1492
+6,Lake View,73009
+6,Lincoln Park,86733
+6,Lincoln Square,9465
+6,Logan Square,23420
+6,Loop,79710
+6,Lower West Side,4970
+6,Mckinley Park,400
+6,Montclare,59
+6,Morgan Park,97
+6,Mount Greenwood,63
+6,Near North Side,143024
+6,Near South Side,19316
+6,Near West Side,68498
+6,New City,486
+6,North Center,9614
+6,North Lawndale,480
+6,North Park,1032
+6,Norwood Park,279
+6,Oakland,250
+6,Ohare,64
+6,Portage Park,985
+6,Pullman,44
+6,Riverdale,13
+6,Rogers Park,5388
+6,Roseland,239
+6,South Chicago,179
+6,South Deering,133
+6,South Lawndale,651
+6,South Shore,594
+6,Uptown,27347
+6,Washington Heights,116
+6,Washington Park,381
+6,West Elsdon,51
+6,West Englewood,130
+6,West Garfield Park,62
+6,West Lawn,135
+6,West Pullman,72
+6,West Ridge,2220
+6,West Town,46081
+6,Woodlawn,2242
+7,Albany Park,1670
+7,Archer Heights,201
+7,Armour Square,4004
+7,Ashburn,153
+7,Auburn Gresham,416
+7,Austin,787
+7,Avalon Park,52
+7,Avondale,3784
+7,Belmont Cragin,800
+7,Beverly,182
+7,Bridgeport,2988
+7,Brighton Park,498
+7,Burnside,5
+7,Calumet Heights,27
+7,Chatham,312
+7,Chicago Lawn,255
+7,Clearing,31
+7,Douglas,5537
+7,Dunning,342
+7,East Garfield Park,572
+7,East Side,156
+7,Edgewater,11736
+7,Edison Park,43
+7,Englewood,210
+7,Forest Glen,261
+7,Fuller Park,154
+7,Gage Park,350
+7,Garfield Ridge,163
+7,Grand Boulevard,965
+7,Greater Grand Crossing,193
+7,Hegewisch,47
+7,Hermosa,635
+7,Humboldt Park,1726
+7,Hyde Park,16315
+7,Irving Park,4837
+7,Jefferson Park,509
+7,Kenwood,1757
+7,Lake View,81696
+7,Lincoln Park,94604
+7,Lincoln Square,10502
+7,Logan Square,26357
+7,Loop,91898
+7,Lower West Side,5971
+7,Mckinley Park,493
+7,Montclare,83
+7,Morgan Park,119
+7,Mount Greenwood,50
+7,Near North Side,162181
+7,Near South Side,21750
+7,Near West Side,78833
+7,New City,636
+7,North Center,10811
+7,North Lawndale,509
+7,North Park,1086
+7,Norwood Park,238
+7,Oakland,285
+7,Ohare,98
+7,Portage Park,1039
+7,Pullman,49
+7,Riverdale,6
+7,Rogers Park,6151
+7,Roseland,275
+7,South Chicago,322
+7,South Deering,108
+7,South Lawndale,736
+7,South Shore,840
+7,Uptown,29359
+7,Washington Heights,102
+7,Washington Park,455
+7,West Elsdon,62
+7,West Englewood,144
+7,West Garfield Park,109
+7,West Lawn,183
+7,West Pullman,86
+7,West Ridge,2631
+7,West Town,52149
+7,Woodlawn,2700
+8,Albany Park,1758
+8,Archer Heights,163
+8,Armour Square,4421
+8,Ashburn,123
+8,Auburn Gresham,441
+8,Austin,823
+8,Avalon Park,26
+8,Avondale,3949
+8,Belmont Cragin,850
+8,Beverly,163
+8,Bridgeport,3336
+8,Brighton Park,595
+8,Burnside,4
+8,Calumet Heights,26
+8,Chatham,262
+8,Chicago Lawn,230
+8,Clearing,50
+8,Douglas,5161
+8,Dunning,288
+8,East Garfield Park,576
+8,East Side,165
+8,Edgewater,12993
+8,Edison Park,33
+8,Englewood,262
+8,Forest Glen,240
+8,Fuller Park,177
+8,Gage Park,367
+8,Garfield Ridge,130
+8,Grand Boulevard,1026
+8,Greater Grand Crossing,240
+8,Hegewisch,48
+8,Hermosa,648
+8,Humboldt Park,1704
+8,Hyde Park,14712
+8,Irving Park,4895
+8,Jefferson Park,653
+8,Kenwood,1733
+8,Lake View,87756
+8,Lincoln Park,100723
+8,Lincoln Square,10666
+8,Logan Square,27853
+8,Loop,95092
+8,Lower West Side,6155
+8,Mckinley Park,524
+8,Montclare,85
+8,Morgan Park,91
+8,Mount Greenwood,81
+8,Near North Side,165309
+8,Near South Side,24059
+8,Near West Side,79093
+8,New City,654
+8,North Center,10767
+8,North Lawndale,612
+8,North Park,991
+8,Norwood Park,201
+8,Oakland,270
+8,Ohare,60
+8,Portage Park,1075
+8,Pullman,83
+8,Riverdale,6
+8,Rogers Park,6560
+8,Roseland,283
+8,South Chicago,254
+8,South Deering,133
+8,South Lawndale,911
+8,South Shore,907
+8,Uptown,30427
+8,Washington Heights,161
+8,Washington Park,459
+8,West Elsdon,79
+8,West Englewood,143
+8,West Garfield Park,94
+8,West Lawn,138
+8,West Pullman,89
+8,West Ridge,2626
+8,West Town,53682
+8,Woodlawn,2495
+9,Albany Park,1819
+9,Archer Heights,200
+9,Armour Square,3773
+9,Ashburn,123
+9,Auburn Gresham,212
+9,Austin,720
+9,Avalon Park,57
+9,Avondale,4107
+9,Belmont Cragin,830
+9,Beverly,142
+9,Bridgeport,3094
+9,Brighton Park,561
+9,Burnside,13
+9,Calumet Heights,55
+9,Chatham,230
+9,Chicago Lawn,170
+9,Clearing,65
+9,Douglas,4014
+9,Dunning,290
+9,East Garfield Park,711
+9,East Side,94
+9,Edgewater,11098
+9,Edison Park,21
+9,Englewood,188
+9,Forest Glen,191
+9,Fuller Park,131
+9,Gage Park,285
+9,Garfield Ridge,141
+9,Grand Boulevard,789
+9,Greater Grand Crossing,135
+9,Hegewisch,61
+9,Hermosa,625
+9,Humboldt Park,1721
+9,Hyde Park,17489
+9,Irving Park,4730
+9,Jefferson Park,499
+9,Kenwood,1470
+9,Lake View,78099
+9,Lincoln Park,85568
+9,Lincoln Square,10392
+9,Logan Square,26318
+9,Loop,81849
+9,Lower West Side,5779
+9,Mckinley Park,488
+9,Montclare,79
+9,Morgan Park,91
+9,Mount Greenwood,73
+9,Near North Side,142134
+9,Near South Side,19542
+9,Near West Side,81581
+9,New City,602
+9,North Center,10638
+9,North Lawndale,1366
+9,North Park,1135
+9,Norwood Park,265
+9,Oakland,264
+9,Ohare,50
+9,Portage Park,938
+9,Pullman,71
+9,Riverdale,13
+9,Rogers Park,5955
+9,Roseland,311
+9,South Chicago,218
+9,South Deering,129
+9,South Lawndale,940
+9,South Shore,653
+9,Uptown,24137
+9,Washington Heights,131
+9,Washington Park,404
+9,West Elsdon,73
+9,West Englewood,116
+9,West Garfield Park,96
+9,West Lawn,124
+9,West Pullman,100
+9,West Ridge,2555
+9,West Town,52952
+9,Woodlawn,4051
+10,Albany Park,1590
+10,Archer Heights,201
+10,Armour Square,3518
+10,Ashburn,136
+10,Auburn Gresham,112
+10,Austin,578
+10,Avalon Park,90
+10,Avondale,3406
+10,Belmont Cragin,646
+10,Beverly,137
+10,Bridgeport,2944
+10,Brighton Park,419
+10,Burnside,4
+10,Calumet Heights,14
+10,Chatham,193
+10,Chicago Lawn,181
+10,Clearing,43
+10,Douglas,2933
+10,Dunning,216
+10,East Garfield Park,577
+10,East Side,71
+10,Edgewater,8702
+10,Edison Park,6
+10,Englewood,179
+10,Forest Glen,148
+10,Fuller Park,152
+10,Gage Park,270
+10,Garfield Ridge,105
+10,Grand Boulevard,681
+10,Greater Grand Crossing,143
+10,Hegewisch,33
+10,Hermosa,614
+10,Humboldt Park,1466
+10,Hyde Park,26761
+10,Irving Park,4160
+10,Jefferson Park,485
+10,Kenwood,1330
+10,Lake View,64735
+10,Lincoln Park,72619
+10,Lincoln Square,9730
+10,Logan Square,23129
+10,Loop,74307
+10,Lower West Side,5246
+10,Mckinley Park,448
+10,Montclare,92
+10,Morgan Park,74
+10,Mount Greenwood,44
+10,Near North Side,129104
+10,Near South Side,16298
+10,Near West Side,79379
+10,New City,432
+10,North Center,9602
+10,North Lawndale,521
+10,North Park,863
+10,Norwood Park,149
+10,Oakland,142
+10,Ohare,27
+10,Portage Park,878
+10,Pullman,70
+10,Riverdale,3
+10,Rogers Park,5391
+10,Roseland,341
+10,South Chicago,134
+10,South Deering,120
+10,South Lawndale,739
+10,South Shore,483
+10,Uptown,19185
+10,Washington Heights,150
+10,Washington Park,510
+10,West Elsdon,71
+10,West Englewood,94
+10,West Garfield Park,75
+10,West Lawn,97
+10,West Pullman,65
+10,West Ridge,2325
+10,West Town,47053
+10,Woodlawn,5870
+11,Albany Park,881
+11,Archer Heights,152
+11,Armour Square,1781
+11,Ashburn,70
+11,Auburn Gresham,79
+11,Austin,373
+11,Avalon Park,79
+11,Avondale,1785
+11,Belmont Cragin,351
+11,Beverly,72
+11,Bridgeport,1825
+11,Brighton Park,283
+11,Calumet Heights,10
+11,Chatham,179
+11,Chicago Lawn,121
+11,Clearing,36
+11,Douglas,1703
+11,Dunning,145
+11,East Garfield Park,358
+11,East Side,46
+11,Edgewater,4789
+11,Edison Park,7
+11,Englewood,184
+11,Forest Glen,127
+11,Fuller Park,69
+11,Gage Park,168
+11,Garfield Ridge,60
+11,Grand Boulevard,424
+11,Greater Grand Crossing,158
+11,Hegewisch,17
+11,Hermosa,398
+11,Humboldt Park,972
+11,Hyde Park,15681
+11,Irving Park,2108
+11,Jefferson Park,252
+11,Kenwood,777
+11,Lake View,33702
+11,Lincoln Park,37230
+11,Lincoln Square,5234
+11,Logan Square,13132
+11,Loop,40233
+11,Lower West Side,2961
+11,Mckinley Park,324
+11,Montclare,40
+11,Morgan Park,43
+11,Mount Greenwood,16
+11,Near North Side,72101
+11,Near South Side,7878
+11,Near West Side,47523
+11,New City,344
+11,North Center,4783
+11,North Lawndale,335
+11,North Park,532
+11,Norwood Park,98
+11,Oakland,110
+11,Ohare,23
+11,Portage Park,441
+11,Pullman,33
+11,Riverdale,6
+11,Rogers Park,3086
+11,Roseland,142
+11,South Chicago,99
+11,South Deering,73
+11,South Lawndale,464
+11,South Shore,270
+11,Uptown,10236
+11,Washington Heights,72
+11,Washington Park,295
+11,West Elsdon,46
+11,West Englewood,45
+11,West Garfield Park,36
+11,West Lawn,58
+11,West Pullman,52
+11,West Ridge,1434
+11,West Town,27595
+11,Woodlawn,3006
+12,Albany Park,375
+12,Archer Heights,80
+12,Armour Square,622
+12,Ashburn,41
+12,Auburn Gresham,31
+12,Austin,146
+12,Avalon Park,4
+12,Avondale,628
+12,Belmont Cragin,180
+12,Beverly,25
+12,Bridgeport,727
+12,Brighton Park,94
+12,Calumet Heights,8
+12,Chatham,59
+12,Chicago Lawn,29
+12,Clearing,8
+12,Douglas,589
+12,Dunning,54
+12,East Garfield Park,136
+12,East Side,17
+12,Edgewater,2046
+12,Edison Park,8
+12,Englewood,75
+12,Forest Glen,58
+12,Fuller Park,35
+12,Gage Park,63
+12,Garfield Ridge,22
+12,Grand Boulevard,211
+12,Greater Grand Crossing,77
+12,Hegewisch,5
+12,Hermosa,156
+12,Humboldt Park,467
+12,Hyde Park,5073
+12,Irving Park,947
+12,Jefferson Park,73
+12,Kenwood,247
+12,Lake View,12579
+12,Lincoln Park,12070
+12,Lincoln Square,2193
+12,Logan Square,5005
+12,Loop,18043
+12,Lower West Side,1291
+12,Mckinley Park,133
+12,Montclare,10
+12,Morgan Park,18
+12,Mount Greenwood,6
+12,Near North Side,30650
+12,Near South Side,2881
+12,Near West Side,20447
+12,New City,209
+12,North Center,1805
+12,North Lawndale,131
+12,North Park,225
+12,Norwood Park,46
+12,Oakland,58
+12,Portage Park,171
+12,Pullman,9
+12,Riverdale,2
+12,Rogers Park,1107
+12,Roseland,49
+12,South Chicago,11
+12,South Deering,21
+12,South Lawndale,195
+12,South Shore,74
+12,Uptown,4008
+12,Washington Heights,32
+12,Washington Park,112
+12,West Elsdon,28
+12,West Englewood,25
+12,West Garfield Park,26
+12,West Lawn,26
+12,West Pullman,10
+12,West Ridge,606
+12,West Town,10608
+12,Woodlawn,774

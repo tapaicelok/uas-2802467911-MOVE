@@ -1,0 +1,2837 @@
+origin_zone,destination_zone,total_trips
+Albany Park,Armour Square,3
+Albany Park,Austin,4
+Albany Park,Avondale,513
+Albany Park,Belmont Cragin,17
+Albany Park,Bridgeport,4
+Albany Park,Dunning,37
+Albany Park,East Garfield Park,11
+Albany Park,Edgewater,205
+Albany Park,Edison Park,8
+Albany Park,Forest Glen,145
+Albany Park,Hermosa,28
+Albany Park,Humboldt Park,28
+Albany Park,Irving Park,2329
+Albany Park,Jefferson Park,155
+Albany Park,Lake View,744
+Albany Park,Lincoln Park,208
+Albany Park,Lincoln Square,1651
+Albany Park,Logan Square,459
+Albany Park,Loop,71
+Albany Park,Lower West Side,11
+Albany Park,Montclare,1
+Albany Park,Near North Side,180
+Albany Park,Near South Side,7
+Albany Park,Near West Side,92
+Albany Park,New City,2
+Albany Park,North Center,548
+Albany Park,North Lawndale,2
+Albany Park,North Park,1106
+Albany Park,Norwood Park,19
+Albany Park,Ohare,1
+Albany Park,Portage Park,184
+Albany Park,Rogers Park,131
+Albany Park,South Lawndale,1
+Albany Park,Uptown,600
+Albany Park,West Garfield Park,3
+Albany Park,West Ridge,196
+Albany Park,West Town,278
+Archer Heights,Ashburn,7
+Archer Heights,Belmont Cragin,2
+Archer Heights,Bridgeport,3
+Archer Heights,Brighton Park,64
+Archer Heights,Chicago Lawn,13
+Archer Heights,Clearing,11
+Archer Heights,East Garfield Park,9
+Archer Heights,Englewood,1
+Archer Heights,Gage Park,36
+Archer Heights,Garfield Ridge,159
+Archer Heights,Grand Boulevard,1
+Archer Heights,Humboldt Park,1
+Archer Heights,Kenwood,1
+Archer Heights,Lake View,1
+Archer Heights,Loop,4
+Archer Heights,Lower West Side,10
+Archer Heights,Mckinley Park,11
+Archer Heights,Mount Greenwood,1
+Archer Heights,Near North Side,3
+Archer Heights,Near South Side,2
+Archer Heights,Near West Side,23
+Archer Heights,New City,10
+Archer Heights,North Lawndale,2
+Archer Heights,Roseland,1
+Archer Heights,South Lawndale,29
+Archer Heights,West Elsdon,152
+Archer Heights,West Lawn,100
+Armour Square,Albany Park,2
+Armour Square,Archer Heights,1
+Armour Square,Ashburn,1
+Armour Square,Auburn Gresham,4
+Armour Square,Austin,4
+Armour Square,Avondale,12
+Armour Square,Belmont Cragin,1
+Armour Square,Beverly,1
+Armour Square,Bridgeport,4155
+Armour Square,Brighton Park,23
+Armour Square,Chicago Lawn,1
+Armour Square,Douglas,2976
+Armour Square,East Garfield Park,1
+Armour Square,East Side,1
+Armour Square,Edgewater,17
+Armour Square,Englewood,5
+Armour Square,Fuller Park,24
+Armour Square,Gage Park,1
+Armour Square,Grand Boulevard,147
+Armour Square,Greater Grand Crossing,8
+Armour Square,Hermosa,1
+Armour Square,Humboldt Park,14
+Armour Square,Hyde Park,343
+Armour Square,Irving Park,11
+Armour Square,Kenwood,45
+Armour Square,Lake View,130
+Armour Square,Lincoln Park,298
+Armour Square,Lincoln Square,11
+Armour Square,Logan Square,94
+Armour Square,Loop,3440
+Armour Square,Lower West Side,1827
+Armour Square,Mckinley Park,178
+Armour Square,Near North Side,1212
+Armour Square,Near South Side,4130
+Armour Square,Near West Side,2290
+Armour Square,New City,255
+Armour Square,North Center,8
+Armour Square,North Lawndale,14
+Armour Square,North Park,1
+Armour Square,Oakland,104
+Armour Square,Riverdale,1
+Armour Square,Rogers Park,4
+Armour Square,Roseland,1
+Armour Square,South Deering,2
+Armour Square,South Lawndale,76
+Armour Square,South Shore,5
+Armour Square,Uptown,36
+Armour Square,Washington Park,5
+Armour Square,West Elsdon,2
+Armour Square,West Ridge,1
+Armour Square,West Town,338
+Armour Square,Woodlawn,37
+Ashburn,Archer Heights,11
+Ashburn,Auburn Gresham,109
+Ashburn,Beverly,35
+Ashburn,Bridgeport,3
+Ashburn,Brighton Park,15
+Ashburn,Chatham,6
+Ashburn,Chicago Lawn,79
+Ashburn,East Garfield Park,1
+Ashburn,Englewood,3
+Ashburn,Gage Park,14
+Ashburn,Garfield Ridge,23
+Ashburn,Hyde Park,1
+Ashburn,Lake View,1
+Ashburn,Logan Square,1
+Ashburn,Loop,1
+Ashburn,Morgan Park,3
+Ashburn,Mount Greenwood,6
+Ashburn,Near North Side,5
+Ashburn,Near West Side,1
+Ashburn,New City,7
+Ashburn,Rogers Park,1
+Ashburn,Roseland,4
+Ashburn,South Deering,2
+Ashburn,South Shore,14
+Ashburn,Washington Heights,8
+Ashburn,West Elsdon,1
+Ashburn,West Englewood,13
+Ashburn,West Lawn,55
+Ashburn,West Pullman,3
+Ashburn,West Town,3
+Ashburn,Woodlawn,1
+Auburn Gresham,Armour Square,1
+Auburn Gresham,Ashburn,106
+Auburn Gresham,Avalon Park,1
+Auburn Gresham,Beverly,63
+Auburn Gresham,Bridgeport,2
+Auburn Gresham,Brighton Park,4
+Auburn Gresham,Chatham,107
+Auburn Gresham,Chicago Lawn,11
+Auburn Gresham,Englewood,57
+Auburn Gresham,Fuller Park,1
+Auburn Gresham,Garfield Ridge,1
+Auburn Gresham,Greater Grand Crossing,8
+Auburn Gresham,Hyde Park,2
+Auburn Gresham,Kenwood,2
+Auburn Gresham,Lincoln Park,2
+Auburn Gresham,Loop,3
+Auburn Gresham,Lower West Side,30
+Auburn Gresham,Morgan Park,10
+Auburn Gresham,Mount Greenwood,5
+Auburn Gresham,Near West Side,7
+Auburn Gresham,New City,4
+Auburn Gresham,North Lawndale,3
+Auburn Gresham,Pullman,1
+Auburn Gresham,Riverdale,1
+Auburn Gresham,Rogers Park,2
+Auburn Gresham,Roseland,28
+Auburn Gresham,South Chicago,2
+Auburn Gresham,South Lawndale,1
+Auburn Gresham,South Shore,5
+Auburn Gresham,Washington Heights,54
+Auburn Gresham,Washington Park,1
+Auburn Gresham,West Englewood,164
+Auburn Gresham,West Lawn,11
+Auburn Gresham,West Pullman,1
+Auburn Gresham,Woodlawn,5
+Austin,Albany Park,3
+Austin,Archer Heights,1
+Austin,Auburn Gresham,1
+Austin,Avondale,12
+Austin,Belmont Cragin,392
+Austin,Bridgeport,2
+Austin,Brighton Park,3
+Austin,Douglas,1
+Austin,Dunning,44
+Austin,East Garfield Park,55
+Austin,Edgewater,2
+Austin,Forest Glen,3
+Austin,Garfield Ridge,3
+Austin,Hermosa,63
+Austin,Humboldt Park,357
+Austin,Hyde Park,2
+Austin,Irving Park,41
+Austin,Jefferson Park,5
+Austin,Lake View,92
+Austin,Lincoln Park,47
+Austin,Lincoln Square,7
+Austin,Logan Square,135
+Austin,Loop,22
+Austin,Lower West Side,2
+Austin,Mckinley Park,1
+Austin,Montclare,32
+Austin,Near North Side,62
+Austin,Near South Side,4
+Austin,Near West Side,175
+Austin,North Center,9
+Austin,North Lawndale,32
+Austin,North Park,3
+Austin,Norwood Park,3
+Austin,Ohare,3
+Austin,Portage Park,51
+Austin,Rogers Park,6
+Austin,South Lawndale,18
+Austin,Uptown,7
+Austin,West Garfield Park,110
+Austin,West Ridge,1
+Austin,West Town,180
+Austin,Woodlawn,1
+Avalon Park,Calumet Heights,30
+Avalon Park,Chatham,34
+Avalon Park,East Side,7
+Avalon Park,Grand Boulevard,1
+Avalon Park,Greater Grand Crossing,5
+Avalon Park,Hegewisch,1
+Avalon Park,Hyde Park,11
+Avalon Park,Kenwood,3
+Avalon Park,Loop,1
+Avalon Park,New City,1
+Avalon Park,Roseland,1
+Avalon Park,South Chicago,51
+Avalon Park,South Deering,12
+Avalon Park,South Shore,48
+Avalon Park,Washington Park,1
+Avalon Park,West Englewood,1
+Avalon Park,West Pullman,1
+Avalon Park,West Town,1
+Avalon Park,Woodlawn,6
+Avondale,Albany Park,550
+Avondale,Armour Square,4
+Avondale,Austin,26
+Avondale,Belmont Cragin,200
+Avondale,Bridgeport,6
+Avondale,Chicago Lawn,1
+Avondale,Douglas,1
+Avondale,Dunning,65
+Avondale,East Garfield Park,57
+Avondale,Edgewater,146
+Avondale,Edison Park,3
+Avondale,Forest Glen,23
+Avondale,Grand Boulevard,1
+Avondale,Hermosa,244
+Avondale,Humboldt Park,300
+Avondale,Hyde Park,6
+Avondale,Irving Park,2837
+Avondale,Jefferson Park,37
+Avondale,Lake View,3692
+Avondale,Lincoln Park,1558
+Avondale,Lincoln Square,556
+Avondale,Logan Square,6406
+Avondale,Loop,284
+Avondale,Lower West Side,19
+Avondale,Mckinley Park,3
+Avondale,Montclare,7
+Avondale,Near North Side,825
+Avondale,Near South Side,22
+Avondale,Near West Side,378
+Avondale,North Center,1525
+Avondale,North Lawndale,15
+Avondale,North Park,124
+Avondale,Norwood Park,13
+Avondale,Ohare,3
+Avondale,Portage Park,323
+Avondale,Rogers Park,34
+Avondale,South Lawndale,13
+Avondale,South Shore,3
+Avondale,Uptown,386
+Avondale,West Garfield Park,3
+Avondale,West Ridge,71
+Avondale,West Town,1806
+Belmont Cragin,Albany Park,15
+Belmont Cragin,Armour Square,2
+Belmont Cragin,Ashburn,1
+Belmont Cragin,Austin,360
+Belmont Cragin,Avondale,148
+Belmont Cragin,Bridgeport,3
+Belmont Cragin,Brighton Park,2
+Belmont Cragin,Dunning,252
+Belmont Cragin,East Garfield Park,8
+Belmont Cragin,Edgewater,6
+Belmont Cragin,Forest Glen,17
+Belmont Cragin,Gage Park,1
+Belmont Cragin,Grand Boulevard,1
+Belmont Cragin,Hermosa,242
+Belmont Cragin,Humboldt Park,355
+Belmont Cragin,Irving Park,71
+Belmont Cragin,Jefferson Park,235
+Belmont Cragin,Lake View,158
+Belmont Cragin,Lincoln Park,72
+Belmont Cragin,Lincoln Square,16
+Belmont Cragin,Logan Square,565
+Belmont Cragin,Loop,31
+Belmont Cragin,Lower West Side,3
+Belmont Cragin,Montclare,76
+Belmont Cragin,Near North Side,40
+Belmont Cragin,Near South Side,6
+Belmont Cragin,Near West Side,36
+Belmont Cragin,North Center,24
+Belmont Cragin,North Lawndale,5
+Belmont Cragin,North Park,9
+Belmont Cragin,Norwood Park,7
+Belmont Cragin,Ohare,28
+Belmont Cragin,Portage Park,248
+Belmont Cragin,Rogers Park,4
+Belmont Cragin,South Lawndale,3
+Belmont Cragin,Uptown,27
+Belmont Cragin,West Garfield Park,15
+Belmont Cragin,West Lawn,1
+Belmont Cragin,West Ridge,8
+Belmont Cragin,West Town,175
+Beverly,Ashburn,31
+Beverly,Auburn Gresham,75
+Beverly,Avalon Park,1
+Beverly,Calumet Heights,1
+Beverly,Chatham,2
+Beverly,Chicago Lawn,10
+Beverly,Englewood,3
+Beverly,Grand Boulevard,1
+Beverly,Greater Grand Crossing,1
+Beverly,Hyde Park,1
+Beverly,Loop,1
+Beverly,Lower West Side,2
+Beverly,Morgan Park,126
+Beverly,Mount Greenwood,31
+Beverly,Near North Side,1
+Beverly,New City,2
+Beverly,Riverdale,1
+Beverly,Roseland,23
+Beverly,South Deering,1
+Beverly,South Lawndale,3
+Beverly,Washington Heights,84
+Beverly,West Englewood,5
+Beverly,West Pullman,11
+Beverly,Woodlawn,2
+Bridgeport,Albany Park,3
+Bridgeport,Archer Heights,6
+Bridgeport,Armour Square,4014
+Bridgeport,Ashburn,3
+Bridgeport,Auburn Gresham,2
+Bridgeport,Avalon Park,1
+Bridgeport,Avondale,4
+Bridgeport,Belmont Cragin,1
+Bridgeport,Beverly,1
+Bridgeport,Brighton Park,114
+Bridgeport,Calumet Heights,1
+Bridgeport,Chatham,1
+Bridgeport,Chicago Lawn,3
+Bridgeport,Douglas,1564
+Bridgeport,East Garfield Park,4
+Bridgeport,Edgewater,3
+Bridgeport,Englewood,12
+Bridgeport,Fuller Park,26
+Bridgeport,Gage Park,9
+Bridgeport,Garfield Ridge,1
+Bridgeport,Grand Boulevard,80
+Bridgeport,Greater Grand Crossing,5
+Bridgeport,Hermosa,2
+Bridgeport,Humboldt Park,5
+Bridgeport,Hyde Park,197
+Bridgeport,Irving Park,10
+Bridgeport,Kenwood,24
+Bridgeport,Lake View,72
+Bridgeport,Lincoln Park,187
+Bridgeport,Lincoln Square,14
+Bridgeport,Logan Square,50
+Bridgeport,Loop,1199
+Bridgeport,Lower West Side,2300
+Bridgeport,Mckinley Park,632
+Bridgeport,Near North Side,596
+Bridgeport,Near South Side,909
+Bridgeport,Near West Side,2934
+Bridgeport,New City,446
+Bridgeport,North Center,16
+Bridgeport,North Lawndale,23
+Bridgeport,Oakland,36
+Bridgeport,Rogers Park,4
+Bridgeport,South Chicago,1
+Bridgeport,South Lawndale,53
+Bridgeport,South Shore,4
+Bridgeport,Uptown,61
+Bridgeport,Washington Heights,1
+Bridgeport,Washington Park,50
+Bridgeport,West Englewood,3
+Bridgeport,West Town,323
+Bridgeport,Woodlawn,9
+Brighton Park,Archer Heights,80
+Brighton Park,Armour Square,16
+Brighton Park,Ashburn,14
+Brighton Park,Austin,7
+Brighton Park,Belmont Cragin,1
+Brighton Park,Bridgeport,56
+Brighton Park,Chicago Lawn,303
+Brighton Park,Clearing,1
+Brighton Park,Douglas,14
+Brighton Park,East Garfield Park,4
+Brighton Park,Edgewater,1
+Brighton Park,Englewood,4
+Brighton Park,Fuller Park,3
+Brighton Park,Gage Park,625
+Brighton Park,Garfield Ridge,47
+Brighton Park,Grand Boulevard,3
+Brighton Park,Greater Grand Crossing,1
+Brighton Park,Humboldt Park,15
+Brighton Park,Hyde Park,5
+Brighton Park,Irving Park,8
+Brighton Park,Jefferson Park,2
+Brighton Park,Kenwood,1
+Brighton Park,Lake View,6
+Brighton Park,Lincoln Park,4
+Brighton Park,Logan Square,9
+Brighton Park,Loop,13
+Brighton Park,Lower West Side,92
+Brighton Park,Mckinley Park,519
+Brighton Park,Morgan Park,1
+Brighton Park,Near North Side,36
+Brighton Park,Near South Side,20
+Brighton Park,Near West Side,36
+Brighton Park,New City,265
+Brighton Park,North Center,2
+Brighton Park,North Lawndale,11
+Brighton Park,Norwood Park,2
+Brighton Park,Roseland,3
+Brighton Park,South Lawndale,68
+Brighton Park,South Shore,1
+Brighton Park,Uptown,2
+Brighton Park,Washington Park,4
+Brighton Park,West Elsdon,10
+Brighton Park,West Englewood,3
+Brighton Park,West Garfield Park,1
+Brighton Park,West Lawn,26
+Brighton Park,West Town,12
+Brighton Park,Woodlawn,4
+Burnside,Avalon Park,1
+Burnside,Calumet Heights,5
+Burnside,Chatham,7
+Burnside,Hyde Park,1
+Burnside,Kenwood,1
+Burnside,Near South Side,1
+Burnside,Near West Side,2
+Burnside,Pullman,3
+Burnside,Roseland,10
+Burnside,South Chicago,1
+Burnside,Woodlawn,2
+Calumet Heights,Avalon Park,31
+Calumet Heights,Burnside,2
+Calumet Heights,Chatham,12
+Calumet Heights,East Side,2
+Calumet Heights,Englewood,1
+Calumet Heights,Greater Grand Crossing,5
+Calumet Heights,Hegewisch,1
+Calumet Heights,Hyde Park,1
+Calumet Heights,Kenwood,1
+Calumet Heights,Morgan Park,1
+Calumet Heights,Near North Side,1
+Calumet Heights,Near South Side,2
+Calumet Heights,Near West Side,1
+Calumet Heights,Pullman,1
+Calumet Heights,Roseland,9
+Calumet Heights,South Chicago,24
+Calumet Heights,South Deering,18
+Calumet Heights,South Shore,17
+Calumet Heights,Washington Heights,2
+Calumet Heights,West Englewood,2
+Calumet Heights,Woodlawn,1
+Chatham,Ashburn,1
+Chatham,Auburn Gresham,107
+Chatham,Austin,1
+Chatham,Avalon Park,71
+Chatham,Beverly,1
+Chatham,Brighton Park,2
+Chatham,Burnside,10
+Chatham,Calumet Heights,29
+Chatham,Chicago Lawn,7
+Chatham,East Garfield Park,1
+Chatham,East Side,5
+Chatham,Englewood,32
+Chatham,Fuller Park,1
+Chatham,Gage Park,2
+Chatham,Grand Boulevard,6
+Chatham,Greater Grand Crossing,184
+Chatham,Hyde Park,41
+Chatham,Kenwood,14
+Chatham,Lake View,1
+Chatham,Lincoln Square,1
+Chatham,Loop,3
+Chatham,Morgan Park,4
+Chatham,Near North Side,3
+Chatham,Near South Side,1
+Chatham,New City,7
+Chatham,North Lawndale,1
+Chatham,Oakland,1
+Chatham,Pullman,10
+Chatham,Roseland,87
+Chatham,South Chicago,24
+Chatham,South Deering,17
+Chatham,South Shore,69
+Chatham,Washington Heights,44
+Chatham,Washington Park,5
+Chatham,West Englewood,12
+Chatham,West Pullman,4
+Chatham,West Town,1
+Chatham,Woodlawn,24
+Chicago Lawn,Archer Heights,6
+Chicago Lawn,Ashburn,92
+Chicago Lawn,Auburn Gresham,14
+Chicago Lawn,Avondale,1
+Chicago Lawn,Belmont Cragin,1
+Chicago Lawn,Beverly,20
+Chicago Lawn,Bridgeport,5
+Chicago Lawn,Brighton Park,191
+Chicago Lawn,Chatham,6
+Chicago Lawn,Clearing,4
+Chicago Lawn,Douglas,4
+Chicago Lawn,East Garfield Park,2
+Chicago Lawn,Englewood,38
+Chicago Lawn,Fuller Park,1
+Chicago Lawn,Gage Park,239
+Chicago Lawn,Garfield Ridge,16
+Chicago Lawn,Greater Grand Crossing,21
+Chicago Lawn,Hyde Park,3
+Chicago Lawn,Kenwood,2
+Chicago Lawn,Lake View,7
+Chicago Lawn,Lincoln Park,4
+Chicago Lawn,Lincoln Square,1
+Chicago Lawn,Logan Square,1
+Chicago Lawn,Loop,2
+Chicago Lawn,Lower West Side,5
+Chicago Lawn,Mckinley Park,8
+Chicago Lawn,Mount Greenwood,1
+Chicago Lawn,Near South Side,4
+Chicago Lawn,Near West Side,11
+Chicago Lawn,New City,61
+Chicago Lawn,North Lawndale,4
+Chicago Lawn,Oakland,1
+Chicago Lawn,Portage Park,1
+Chicago Lawn,Roseland,1
+Chicago Lawn,South Deering,1
+Chicago Lawn,South Lawndale,20
+Chicago Lawn,South Shore,3
+Chicago Lawn,Washington Heights,2
+Chicago Lawn,Washington Park,3
+Chicago Lawn,West Elsdon,15
+Chicago Lawn,West Englewood,46
+Chicago Lawn,West Lawn,60
+Chicago Lawn,West Town,6
+Chicago Lawn,Woodlawn,3
+Clearing,Archer Heights,9
+Clearing,Ashburn,5
+Clearing,Brighton Park,1
+Clearing,Chicago Lawn,1
+Clearing,Gage Park,4
+Clearing,Garfield Ridge,67
+Clearing,Loop,1
+Clearing,South Lawndale,1
+Clearing,West Elsdon,2
+Clearing,West Lawn,16
+Clearing,West Town,7
+Douglas,Archer Heights,3
+Douglas,Armour Square,3347
+Douglas,Avondale,2
+Douglas,Beverly,1
+Douglas,Bridgeport,1653
+Douglas,Brighton Park,12
+Douglas,Chatham,6
+Douglas,East Garfield Park,6
+Douglas,Edgewater,24
+Douglas,Englewood,6
+Douglas,Fuller Park,92
+Douglas,Grand Boulevard,758
+Douglas,Greater Grand Crossing,11
+Douglas,Hermosa,1
+Douglas,Humboldt Park,2
+Douglas,Hyde Park,1059
+Douglas,Irving Park,4
+Douglas,Kenwood,586
+Douglas,Lake View,109
+Douglas,Lincoln Park,319
+Douglas,Lincoln Square,3
+Douglas,Logan Square,13
+Douglas,Loop,3053
+Douglas,Lower West Side,470
+Douglas,Mckinley Park,103
+Douglas,Morgan Park,1
+Douglas,Near North Side,1475
+Douglas,Near South Side,3831
+Douglas,Near West Side,1006
+Douglas,New City,61
+Douglas,North Center,16
+Douglas,North Lawndale,9
+Douglas,Oakland,395
+Douglas,Rogers Park,5
+Douglas,Roseland,1
+Douglas,South Chicago,3
+Douglas,South Deering,1
+Douglas,South Lawndale,117
+Douglas,South Shore,55
+Douglas,Uptown,50
+Douglas,Washington Park,82
+Douglas,West Englewood,1
+Douglas,West Garfield Park,1
+Douglas,West Lawn,1
+Douglas,West Ridge,6
+Douglas,West Town,71
+Douglas,Woodlawn,269
+Dunning,Albany Park,12
+Dunning,Austin,54
+Dunning,Avondale,39
+Dunning,Belmont Cragin,198
+Dunning,Edgewater,4
+Dunning,Edison Park,1
+Dunning,Forest Glen,7
+Dunning,Hermosa,10
+Dunning,Humboldt Park,8
+Dunning,Irving Park,87
+Dunning,Jefferson Park,110
+Dunning,Lake View,44
+Dunning,Lincoln Park,36
+Dunning,Lincoln Square,8
+Dunning,Logan Square,31
+Dunning,Loop,4
+Dunning,Montclare,105
+Dunning,Near North Side,6
+Dunning,Near West Side,3
+Dunning,North Center,10
+Dunning,North Park,18
+Dunning,Norwood Park,30
+Dunning,Ohare,37
+Dunning,Portage Park,192
+Dunning,Uptown,8
+Dunning,West Garfield Park,2
+Dunning,West Ridge,4
+Dunning,West Town,7
+East Garfield Park,Albany Park,29
+East Garfield Park,Archer Heights,1
+East Garfield Park,Armour Square,10
+East Garfield Park,Ashburn,1
+East Garfield Park,Austin,88
+East Garfield Park,Avondale,60
+East Garfield Park,Belmont Cragin,13
+East Garfield Park,Bridgeport,5
+East Garfield Park,Brighton Park,4
+East Garfield Park,Douglas,3
+East Garfield Park,Edgewater,8
+East Garfield Park,Gage Park,1
+East Garfield Park,Garfield Ridge,1
+East Garfield Park,Grand Boulevard,1
+East Garfield Park,Hermosa,8
+East Garfield Park,Humboldt Park,567
+East Garfield Park,Hyde Park,2
+East Garfield Park,Irving Park,29
+East Garfield Park,Kenwood,1
+East Garfield Park,Lake View,47
+East Garfield Park,Lincoln Park,65
+East Garfield Park,Lincoln Square,12
+East Garfield Park,Logan Square,248
+East Garfield Park,Loop,107
+East Garfield Park,Lower West Side,39
+East Garfield Park,Mckinley Park,1
+East Garfield Park,Montclare,1
+East Garfield Park,Near North Side,126
+East Garfield Park,Near South Side,9
+East Garfield Park,Near West Side,724
+East Garfield Park,New City,5
+East Garfield Park,North Center,8
+East Garfield Park,North Lawndale,257
+East Garfield Park,North Park,2
+East Garfield Park,Oakland,2
+East Garfield Park,Portage Park,2
+East Garfield Park,Rogers Park,5
+East Garfield Park,South Lawndale,118
+East Garfield Park,Uptown,7
+East Garfield Park,West Garfield Park,54
+East Garfield Park,West Ridge,1
+East Garfield Park,West Town,923
+East Side,Avalon Park,4
+East Side,Calumet Heights,4
+East Side,Chatham,4
+East Side,Douglas,2
+East Side,Edgewater,1
+East Side,Grand Boulevard,1
+East Side,Greater Grand Crossing,3
+East Side,Hegewisch,52
+East Side,Hyde Park,54
+East Side,Kenwood,2
+East Side,Lake View,4
+East Side,Lincoln Park,1
+East Side,Loop,13
+East Side,Near North Side,6
+East Side,Near South Side,1
+East Side,Roseland,4
+East Side,South Chicago,75
+East Side,South Deering,41
+East Side,South Shore,19
+East Side,Uptown,1
+East Side,Washington Heights,1
+East Side,Woodlawn,1
+Edgewater,Albany Park,265
+Edgewater,Armour Square,14
+Edgewater,Austin,1
+Edgewater,Avondale,185
+Edgewater,Belmont Cragin,2
+Edgewater,Bridgeport,5
+Edgewater,Brighton Park,2
+Edgewater,Chatham,2
+Edgewater,Clearing,1
+Edgewater,Douglas,14
+Edgewater,Dunning,2
+Edgewater,East Garfield Park,4
+Edgewater,Edison Park,1
+Edgewater,Forest Glen,25
+Edgewater,Fuller Park,1
+Edgewater,Greater Grand Crossing,1
+Edgewater,Hermosa,166
+Edgewater,Humboldt Park,36
+Edgewater,Hyde Park,50
+Edgewater,Irving Park,465
+Edgewater,Jefferson Park,167
+Edgewater,Kenwood,6
+Edgewater,Lake View,10321
+Edgewater,Lincoln Park,3226
+Edgewater,Lincoln Square,5557
+Edgewater,Logan Square,542
+Edgewater,Loop,1196
+Edgewater,Lower West Side,54
+Edgewater,Mckinley Park,3
+Edgewater,Near North Side,2708
+Edgewater,Near South Side,206
+Edgewater,Near West Side,271
+Edgewater,New City,4
+Edgewater,North Center,1963
+Edgewater,North Lawndale,83
+Edgewater,North Park,422
+Edgewater,Norwood Park,8
+Edgewater,Oakland,2
+Edgewater,Ohare,3
+Edgewater,Portage Park,59
+Edgewater,Rogers Park,6834
+Edgewater,South Lawndale,2
+Edgewater,South Shore,18
+Edgewater,Uptown,16533
+Edgewater,West Elsdon,2
+Edgewater,West Garfield Park,2
+Edgewater,West Ridge,3005
+Edgewater,West Town,595
+Edgewater,Woodlawn,18
+Edison Park,Albany Park,4
+Edison Park,Avondale,1
+Edison Park,Dunning,3
+Edison Park,Edgewater,1
+Edison Park,Forest Glen,8
+Edison Park,Irving Park,3
+Edison Park,Jefferson Park,11
+Edison Park,Lake View,2
+Edison Park,Lincoln Park,2
+Edison Park,Lincoln Square,1
+Edison Park,Logan Square,1
+Edison Park,North Park,1
+Edison Park,Norwood Park,45
+Edison Park,Ohare,5
+Edison Park,Portage Park,1
+Edison Park,Rogers Park,2
+Englewood,Armour Square,4
+Englewood,Ashburn,3
+Englewood,Auburn Gresham,54
+Englewood,Avalon Park,1
+Englewood,Beverly,1
+Englewood,Bridgeport,11
+Englewood,Chatham,35
+Englewood,Chicago Lawn,24
+Englewood,Clearing,1
+Englewood,Douglas,6
+Englewood,East Side,2
+Englewood,Fuller Park,10
+Englewood,Gage Park,7
+Englewood,Garfield Ridge,1
+Englewood,Grand Boulevard,24
+Englewood,Greater Grand Crossing,261
+Englewood,Hyde Park,121
+Englewood,Irving Park,1
+Englewood,Kenwood,15
+Englewood,Lake View,1
+Englewood,Lincoln Park,1
+Englewood,Loop,7
+Englewood,Lower West Side,16
+Englewood,Mckinley Park,7
+Englewood,Near North Side,4
+Englewood,Near South Side,11
+Englewood,Near West Side,5
+Englewood,New City,43
+Englewood,Oakland,1
+Englewood,Riverdale,1
+Englewood,Rogers Park,1
+Englewood,Roseland,5
+Englewood,South Chicago,6
+Englewood,South Lawndale,2
+Englewood,South Shore,12
+Englewood,Washington Heights,8
+Englewood,Washington Park,88
+Englewood,West Englewood,131
+Englewood,West Lawn,1
+Englewood,West Pullman,2
+Englewood,West Town,8
+Englewood,Woodlawn,126
+Forest Glen,Albany Park,118
+Forest Glen,Austin,2
+Forest Glen,Avondale,40
+Forest Glen,Belmont Cragin,15
+Forest Glen,Dunning,1
+Forest Glen,Edgewater,22
+Forest Glen,Edison Park,5
+Forest Glen,Humboldt Park,1
+Forest Glen,Irving Park,85
+Forest Glen,Jefferson Park,283
+Forest Glen,Lake View,35
+Forest Glen,Lincoln Park,13
+Forest Glen,Lincoln Square,46
+Forest Glen,Logan Square,22
+Forest Glen,Loop,3
+Forest Glen,Near North Side,10
+Forest Glen,Near West Side,7
+Forest Glen,North Center,14
+Forest Glen,North Park,190
+Forest Glen,Norwood Park,46
+Forest Glen,Ohare,4
+Forest Glen,Portage Park,39
+Forest Glen,Rogers Park,26
+Forest Glen,Uptown,26
+Forest Glen,West Ridge,54
+Forest Glen,West Town,8
+Fuller Park,Armour Square,8
+Fuller Park,Ashburn,2
+Fuller Park,Auburn Gresham,2
+Fuller Park,Bridgeport,16
+Fuller Park,Brighton Park,5
+Fuller Park,Chicago Lawn,1
+Fuller Park,Douglas,80
+Fuller Park,Englewood,28
+Fuller Park,Gage Park,2
+Fuller Park,Grand Boulevard,95
+Fuller Park,Greater Grand Crossing,17
+Fuller Park,Hyde Park,215
+Fuller Park,Kenwood,54
+Fuller Park,Logan Square,1
+Fuller Park,Loop,1
+Fuller Park,Lower West Side,2
+Fuller Park,Mckinley Park,1
+Fuller Park,Near North Side,2
+Fuller Park,Near South Side,5
+Fuller Park,Near West Side,5
+Fuller Park,New City,356
+Fuller Park,Oakland,3
+Fuller Park,South Lawndale,1
+Fuller Park,South Shore,3
+Fuller Park,Washington Park,63
+Fuller Park,West Englewood,7
+Fuller Park,West Town,16
+Fuller Park,Woodlawn,35
+Gage Park,Archer Heights,46
+Gage Park,Armour Square,8
+Gage Park,Ashburn,14
+Gage Park,Austin,1
+Gage Park,Belmont Cragin,1
+Gage Park,Bridgeport,4
+Gage Park,Brighton Park,582
+Gage Park,Chatham,3
+Gage Park,Chicago Lawn,233
+Gage Park,Clearing,3
+Gage Park,East Garfield Park,1
+Gage Park,Englewood,5
+Gage Park,Fuller Park,2
+Gage Park,Garfield Ridge,16
+Gage Park,Grand Boulevard,1
+Gage Park,Hyde Park,13
+Gage Park,Lake View,4
+Gage Park,Lincoln Park,12
+Gage Park,Loop,4
+Gage Park,Lower West Side,27
+Gage Park,Mckinley Park,35
+Gage Park,Near North Side,2
+Gage Park,Near South Side,21
+Gage Park,Near West Side,6
+Gage Park,New City,134
+Gage Park,North Lawndale,1
+Gage Park,South Lawndale,9
+Gage Park,South Shore,1
+Gage Park,Washington Park,1
+Gage Park,West Elsdon,58
+Gage Park,West Englewood,10
+Gage Park,West Garfield Park,2
+Gage Park,West Lawn,35
+Gage Park,West Town,3
+Gage Park,Woodlawn,3
+Garfield Ridge,Archer Heights,81
+Garfield Ridge,Ashburn,17
+Garfield Ridge,Austin,3
+Garfield Ridge,Bridgeport,1
+Garfield Ridge,Brighton Park,29
+Garfield Ridge,Chatham,2
+Garfield Ridge,Chicago Lawn,15
+Garfield Ridge,Clearing,103
+Garfield Ridge,Englewood,2
+Garfield Ridge,Gage Park,22
+Garfield Ridge,Hyde Park,3
+Garfield Ridge,Logan Square,1
+Garfield Ridge,Loop,6
+Garfield Ridge,Lower West Side,3
+Garfield Ridge,Mckinley Park,4
+Garfield Ridge,Near North Side,1
+Garfield Ridge,Near West Side,4
+Garfield Ridge,New City,3
+Garfield Ridge,North Lawndale,4
+Garfield Ridge,Riverdale,1
+Garfield Ridge,Roseland,1
+Garfield Ridge,South Lawndale,22
+Garfield Ridge,South Shore,2
+Garfield Ridge,Washington Park,1
+Garfield Ridge,West Elsdon,38
+Garfield Ridge,West Lawn,316
+Garfield Ridge,West Town,6
+Garfield Ridge,Woodlawn,2
+Grand Boulevard,Armour Square,117
+Grand Boulevard,Ashburn,1
+Grand Boulevard,Avalon Park,1
+Grand Boulevard,Bridgeport,53
+Grand Boulevard,Brighton Park,1
+Grand Boulevard,Chatham,10
+Grand Boulevard,Douglas,654
+Grand Boulevard,East Garfield Park,1
+Grand Boulevard,Englewood,18
+Grand Boulevard,Fuller Park,139
+Grand Boulevard,Garfield Ridge,2
+Grand Boulevard,Greater Grand Crossing,23
+Grand Boulevard,Humboldt Park,2
+Grand Boulevard,Hyde Park,1135
+Grand Boulevard,Irving Park,2
+Grand Boulevard,Kenwood,729
+Grand Boulevard,Lake View,12
+Grand Boulevard,Lincoln Park,26
+Grand Boulevard,Logan Square,7
+Grand Boulevard,Loop,244
+Grand Boulevard,Lower West Side,46
+Grand Boulevard,Mckinley Park,6
+Grand Boulevard,Near North Side,150
+Grand Boulevard,Near South Side,223
+Grand Boulevard,Near West Side,65
+Grand Boulevard,New City,88
+Grand Boulevard,North Lawndale,3
+Grand Boulevard,Oakland,153
+Grand Boulevard,Rogers Park,1
+Grand Boulevard,Roseland,5
+Grand Boulevard,South Chicago,4
+Grand Boulevard,South Lawndale,7
+Grand Boulevard,South Shore,34
+Grand Boulevard,Uptown,7
+Grand Boulevard,Washington Park,220
+Grand Boulevard,West Englewood,1
+Grand Boulevard,West Town,24
+Grand Boulevard,Woodlawn,191
+Greater Grand Crossing,Armour Square,3
+Greater Grand Crossing,Ashburn,2
+Greater Grand Crossing,Auburn Gresham,23
+Greater Grand Crossing,Avalon Park,7
+Greater Grand Crossing,Beverly,1
+Greater Grand Crossing,Bridgeport,5
+Greater Grand Crossing,Brighton Park,1
+Greater Grand Crossing,Burnside,1
+Greater Grand Crossing,Calumet Heights,6
+Greater Grand Crossing,Chatham,175
+Greater Grand Crossing,Chicago Lawn,17
+Greater Grand Crossing,Douglas,1
+Greater Grand Crossing,East Side,2
+Greater Grand Crossing,Englewood,264
+Greater Grand Crossing,Fuller Park,2
+Greater Grand Crossing,Gage Park,3
+Greater Grand Crossing,Grand Boulevard,19
+Greater Grand Crossing,Hyde Park,66
+Greater Grand Crossing,Kenwood,16
+Greater Grand Crossing,Loop,12
+Greater Grand Crossing,Near North Side,4
+Greater Grand Crossing,Near South Side,5
+Greater Grand Crossing,Near West Side,2
+Greater Grand Crossing,New City,1
+Greater Grand Crossing,Oakland,2
+Greater Grand Crossing,Pullman,1
+Greater Grand Crossing,Rogers Park,1
+Greater Grand Crossing,Roseland,8
+Greater Grand Crossing,South Chicago,12
+Greater Grand Crossing,South Deering,1
+Greater Grand Crossing,South Shore,174
+Greater Grand Crossing,Washington Heights,2
+Greater Grand Crossing,Washington Park,27
+Greater Grand Crossing,West Englewood,40
+Greater Grand Crossing,West Town,1
+Greater Grand Crossing,Woodlawn,160
+Hegewisch,Armour Square,1
+Hegewisch,Ashburn,1
+Hegewisch,Calumet Heights,1
+Hegewisch,Chatham,1
+Hegewisch,East Side,44
+Hegewisch,Loop,1
+Hegewisch,Roseland,10
+Hegewisch,South Chicago,1
+Hegewisch,South Deering,8
+Hermosa,Albany Park,33
+Hermosa,Armour Square,2
+Hermosa,Austin,85
+Hermosa,Avondale,242
+Hermosa,Belmont Cragin,275
+Hermosa,Bridgeport,4
+Hermosa,Douglas,1
+Hermosa,Dunning,14
+Hermosa,East Garfield Park,5
+Hermosa,Edgewater,163
+Hermosa,Forest Glen,4
+Hermosa,Garfield Ridge,1
+Hermosa,Humboldt Park,215
+Hermosa,Hyde Park,3
+Hermosa,Irving Park,232
+Hermosa,Jefferson Park,11
+Hermosa,Lake View,291
+Hermosa,Lincoln Park,140
+Hermosa,Lincoln Square,53
+Hermosa,Logan Square,1641
+Hermosa,Loop,130
+Hermosa,Lower West Side,7
+Hermosa,Montclare,8
+Hermosa,Near North Side,80
+Hermosa,Near South Side,1
+Hermosa,Near West Side,69
+Hermosa,New City,1
+Hermosa,North Center,26
+Hermosa,North Lawndale,3
+Hermosa,North Park,13
+Hermosa,Norwood Park,1
+Hermosa,Portage Park,103
+Hermosa,Rogers Park,19
+Hermosa,South Lawndale,1
+Hermosa,Uptown,53
+Hermosa,West Garfield Park,6
+Hermosa,West Ridge,1
+Hermosa,West Town,447
+Humboldt Park,Albany Park,29
+Humboldt Park,Archer Heights,4
+Humboldt Park,Armour Square,4
+Humboldt Park,Ashburn,1
+Humboldt Park,Austin,409
+Humboldt Park,Avondale,333
+Humboldt Park,Belmont Cragin,304
+Humboldt Park,Bridgeport,9
+Humboldt Park,Brighton Park,7
+Humboldt Park,Douglas,1
+Humboldt Park,Dunning,6
+Humboldt Park,East Garfield Park,443
+Humboldt Park,Edgewater,20
+Humboldt Park,Forest Glen,1
+Humboldt Park,Garfield Ridge,1
+Humboldt Park,Hermosa,215
+Humboldt Park,Hyde Park,4
+Humboldt Park,Irving Park,116
+Humboldt Park,Jefferson Park,4
+Humboldt Park,Lake View,197
+Humboldt Park,Lincoln Park,361
+Humboldt Park,Lincoln Square,44
+Humboldt Park,Logan Square,2711
+Humboldt Park,Loop,178
+Humboldt Park,Lower West Side,78
+Humboldt Park,Mckinley Park,4
+Humboldt Park,Near North Side,559
+Humboldt Park,Near South Side,63
+Humboldt Park,Near West Side,668
+Humboldt Park,New City,3
+Humboldt Park,North Center,71
+Humboldt Park,North Lawndale,57
+Humboldt Park,North Park,7
+Humboldt Park,Norwood Park,2
+Humboldt Park,Portage Park,14
+Humboldt Park,Rogers Park,8
+Humboldt Park,South Lawndale,30
+Humboldt Park,Uptown,42
+Humboldt Park,West Garfield Park,54
+Humboldt Park,West Ridge,15
+Humboldt Park,West Town,3490
+Humboldt Park,Woodlawn,1
+Hyde Park,Archer Heights,2
+Hyde Park,Armour Square,482
+Hyde Park,Ashburn,3
+Hyde Park,Auburn Gresham,7
+Hyde Park,Austin,4
+Hyde Park,Avalon Park,9
+Hyde Park,Avondale,4
+Hyde Park,Beverly,1
+Hyde Park,Bridgeport,210
+Hyde Park,Brighton Park,3
+Hyde Park,Calumet Heights,1
+Hyde Park,Chatham,51
+Hyde Park,Chicago Lawn,6
+Hyde Park,Douglas,1092
+Hyde Park,Dunning,1
+Hyde Park,East Garfield Park,3
+Hyde Park,East Side,36
+Hyde Park,Edgewater,54
+Hyde Park,Englewood,136
+Hyde Park,Fuller Park,264
+Hyde Park,Gage Park,10
+Hyde Park,Garfield Ridge,6
+Hyde Park,Grand Boulevard,1426
+Hyde Park,Greater Grand Crossing,75
+Hyde Park,Hermosa,1
+Hyde Park,Humboldt Park,3
+Hyde Park,Irving Park,4
+Hyde Park,Kenwood,5183
+Hyde Park,Lake View,253
+Hyde Park,Lincoln Park,467
+Hyde Park,Lincoln Square,15
+Hyde Park,Logan Square,40
+Hyde Park,Loop,3751
+Hyde Park,Lower West Side,164
+Hyde Park,Mckinley Park,18
+Hyde Park,Montclare,1
+Hyde Park,Near North Side,1711
+Hyde Park,Near South Side,2497
+Hyde Park,Near West Side,341
+Hyde Park,New City,51
+Hyde Park,North Center,8
+Hyde Park,North Lawndale,5
+Hyde Park,Oakland,155
+Hyde Park,Ohare,1
+Hyde Park,Portage Park,1
+Hyde Park,Pullman,5
+Hyde Park,Riverdale,2
+Hyde Park,Rogers Park,12
+Hyde Park,Roseland,5
+Hyde Park,South Chicago,76
+Hyde Park,South Deering,1
+Hyde Park,South Lawndale,17
+Hyde Park,South Shore,819
+Hyde Park,Uptown,118
+Hyde Park,Washington Heights,1
+Hyde Park,Washington Park,1603
+Hyde Park,West Elsdon,2
+Hyde Park,West Englewood,32
+Hyde Park,West Garfield Park,1
+Hyde Park,West Lawn,2
+Hyde Park,West Ridge,3
+Hyde Park,West Town,97
+Hyde Park,Woodlawn,25470
+Irving Park,Albany Park,2082
+Irving Park,Armour Square,5
+Irving Park,Austin,52
+Irving Park,Avondale,2532
+Irving Park,Belmont Cragin,169
+Irving Park,Bridgeport,6
+Irving Park,Brighton Park,1
+Irving Park,Douglas,1
+Irving Park,Dunning,221
+Irving Park,East Garfield Park,26
+Irving Park,Edgewater,430
+Irving Park,Edison Park,11
+Irving Park,Forest Glen,87
+Irving Park,Grand Boulevard,1
+Irving Park,Hermosa,252
+Irving Park,Humboldt Park,103
+Irving Park,Hyde Park,1
+Irving Park,Jefferson Park,163
+Irving Park,Lake View,3813
+Irving Park,Lincoln Park,865
+Irving Park,Lincoln Square,2239
+Irving Park,Logan Square,2707
+Irving Park,Loop,270
+Irving Park,Lower West Side,25
+Irving Park,Mckinley Park,6
+Irving Park,Montclare,3
+Irving Park,Near North Side,681
+Irving Park,Near South Side,21
+Irving Park,Near West Side,414
+Irving Park,New City,2
+Irving Park,North Center,2524
+Irving Park,North Lawndale,10
+Irving Park,North Park,281
+Irving Park,Norwood Park,34
+Irving Park,Ohare,5
+Irving Park,Portage Park,1783
+Irving Park,Rogers Park,211
+Irving Park,South Lawndale,6
+Irving Park,South Shore,1
+Irving Park,Uptown,1389
+Irving Park,West Ridge,187
+Irving Park,West Town,1111
+Irving Park,Woodlawn,1
+Jefferson Park,Albany Park,143
+Jefferson Park,Austin,9
+Jefferson Park,Avondale,34
+Jefferson Park,Belmont Cragin,225
+Jefferson Park,Brighton Park,1
+Jefferson Park,Dunning,92
+Jefferson Park,Edgewater,111
+Jefferson Park,Edison Park,19
+Jefferson Park,Forest Glen,315
+Jefferson Park,Hermosa,12
+Jefferson Park,Humboldt Park,4
+Jefferson Park,Irving Park,164
+Jefferson Park,Lake View,64
+Jefferson Park,Lincoln Park,20
+Jefferson Park,Lincoln Square,106
+Jefferson Park,Logan Square,40
+Jefferson Park,Loop,9
+Jefferson Park,Lower West Side,3
+Jefferson Park,Montclare,1
+Jefferson Park,Near North Side,23
+Jefferson Park,Near South Side,2
+Jefferson Park,Near West Side,19
+Jefferson Park,North Center,14
+Jefferson Park,North Park,64
+Jefferson Park,Norwood Park,449
+Jefferson Park,Ohare,17
+Jefferson Park,Portage Park,721
+Jefferson Park,Rogers Park,17
+Jefferson Park,South Lawndale,1
+Jefferson Park,Uptown,86
+Jefferson Park,West Ridge,107
+Jefferson Park,West Town,24
+Kenwood,Archer Heights,1
+Kenwood,Armour Square,45
+Kenwood,Auburn Gresham,3
+Kenwood,Avalon Park,3
+Kenwood,Bridgeport,39
+Kenwood,Chatham,15
+Kenwood,Douglas,586
+Kenwood,East Garfield Park,1
+Kenwood,Edgewater,10
+Kenwood,Englewood,20
+Kenwood,Fuller Park,139
+Kenwood,Gage Park,1
+Kenwood,Grand Boulevard,876
+Kenwood,Greater Grand Crossing,10
+Kenwood,Humboldt Park,1
+Kenwood,Hyde Park,5452
+Kenwood,Lake View,29
+Kenwood,Lincoln Park,68
+Kenwood,Lincoln Square,13
+Kenwood,Logan Square,5
+Kenwood,Loop,676
+Kenwood,Lower West Side,26
+Kenwood,Mckinley Park,4
+Kenwood,Near North Side,237
+Kenwood,Near South Side,435
+Kenwood,Near West Side,159
+Kenwood,New City,23
+Kenwood,Oakland,132
+Kenwood,Roseland,1
+Kenwood,South Chicago,3
+Kenwood,South Lawndale,2
+Kenwood,South Shore,91
+Kenwood,Uptown,15
+Kenwood,Washington Park,163
+Kenwood,West Englewood,2
+Kenwood,West Garfield Park,2
+Kenwood,West Town,31
+Kenwood,Woodlawn,628
+Lake View,Albany Park,796
+Lake View,Archer Heights,2
+Lake View,Armour Square,125
+Lake View,Ashburn,2
+Lake View,Auburn Gresham,1
+Lake View,Austin,53
+Lake View,Avondale,3754
+Lake View,Belmont Cragin,134
+Lake View,Bridgeport,76
+Lake View,Brighton Park,9
+Lake View,Chatham,2
+Lake View,Chicago Lawn,2
+Lake View,Douglas,128
+Lake View,Dunning,34
+Lake View,East Garfield Park,45
+Lake View,East Side,3
+Lake View,Edgewater,11214
+Lake View,Edison Park,7
+Lake View,Englewood,2
+Lake View,Forest Glen,58
+Lake View,Gage Park,4
+Lake View,Grand Boulevard,13
+Lake View,Greater Grand Crossing,2
+Lake View,Hermosa,227
+Lake View,Humboldt Park,173
+Lake View,Hyde Park,211
+Lake View,Irving Park,3990
+Lake View,Jefferson Park,78
+Lake View,Kenwood,32
+Lake View,Lincoln Park,105323
+Lake View,Lincoln Square,13103
+Lake View,Logan Square,11559
+Lake View,Loop,13602
+Lake View,Lower West Side,203
+Lake View,Mckinley Park,9
+Lake View,Montclare,3
+Lake View,Near North Side,46848
+Lake View,Near South Side,1777
+Lake View,Near West Side,8795
+Lake View,New City,11
+Lake View,North Center,24704
+Lake View,North Lawndale,37
+Lake View,North Park,256
+Lake View,Norwood Park,35
+Lake View,Oakland,9
+Lake View,Ohare,11
+Lake View,Portage Park,265
+Lake View,Rogers Park,1882
+Lake View,Roseland,1
+Lake View,South Chicago,3
+Lake View,South Lawndale,12
+Lake View,South Shore,19
+Lake View,Uptown,54421
+Lake View,Washington Heights,2
+Lake View,Washington Park,2
+Lake View,West Garfield Park,6
+Lake View,West Ridge,597
+Lake View,West Town,13567
+Lake View,Woodlawn,32
+Lincoln Park,Albany Park,430
+Lincoln Park,Archer Heights,1
+Lincoln Park,Armour Square,290
+Lincoln Park,Ashburn,1
+Lincoln Park,Auburn Gresham,1
+Lincoln Park,Austin,88
+Lincoln Park,Avondale,1750
+Lincoln Park,Belmont Cragin,81
+Lincoln Park,Bridgeport,151
+Lincoln Park,Brighton Park,3
+Lincoln Park,Chicago Lawn,1
+Lincoln Park,Douglas,295
+Lincoln Park,Dunning,8
+Lincoln Park,East Garfield Park,79
+Lincoln Park,East Side,2
+Lincoln Park,Edgewater,3596
+Lincoln Park,Edison Park,1
+Lincoln Park,Forest Glen,16
+Lincoln Park,Grand Boulevard,17
+Lincoln Park,Greater Grand Crossing,1
+Lincoln Park,Hermosa,194
+Lincoln Park,Humboldt Park,394
+Lincoln Park,Hyde Park,436
+Lincoln Park,Irving Park,1089
+Lincoln Park,Jefferson Park,25
+Lincoln Park,Kenwood,55
+Lincoln Park,Lake View,105633
+Lincoln Park,Lincoln Square,2241
+Lincoln Park,Logan Square,22714
+Lincoln Park,Loop,33494
+Lincoln Park,Lower West Side,362
+Lincoln Park,Mckinley Park,9
+Lincoln Park,Montclare,1
+Lincoln Park,Near North Side,137989
+Lincoln Park,Near South Side,3889
+Lincoln Park,Near West Side,22298
+Lincoln Park,New City,20
+Lincoln Park,North Center,7766
+Lincoln Park,North Lawndale,49
+Lincoln Park,North Park,90
+Lincoln Park,Norwood Park,9
+Lincoln Park,Oakland,5
+Lincoln Park,Ohare,2
+Lincoln Park,Portage Park,97
+Lincoln Park,Pullman,1
+Lincoln Park,Rogers Park,878
+Lincoln Park,South Chicago,2
+Lincoln Park,South Lawndale,53
+Lincoln Park,South Shore,16
+Lincoln Park,Uptown,13398
+Lincoln Park,Washington Park,9
+Lincoln Park,West Englewood,2
+Lincoln Park,West Garfield Park,1
+Lincoln Park,West Ridge,155
+Lincoln Park,West Town,24951
+Lincoln Park,Woodlawn,46
+Lincoln Square,Albany Park,1827
+Lincoln Square,Armour Square,7
+Lincoln Square,Austin,6
+Lincoln Square,Avondale,533
+Lincoln Square,Belmont Cragin,12
+Lincoln Square,Bridgeport,13
+Lincoln Square,Brighton Park,1
+Lincoln Square,Douglas,3
+Lincoln Square,Dunning,16
+Lincoln Square,East Garfield Park,8
+Lincoln Square,Edgewater,5553
+Lincoln Square,Edison Park,1
+Lincoln Square,Forest Glen,51
+Lincoln Square,Greater Grand Crossing,2
+Lincoln Square,Hermosa,72
+Lincoln Square,Humboldt Park,68
+Lincoln Square,Hyde Park,12
+Lincoln Square,Irving Park,2609
+Lincoln Square,Jefferson Park,125
+Lincoln Square,Kenwood,4
+Lincoln Square,Lake View,12087
+Lincoln Square,Lincoln Park,2168
+Lincoln Square,Logan Square,1407
+Lincoln Square,Loop,700
+Lincoln Square,Lower West Side,34
+Lincoln Square,Mckinley Park,3
+Lincoln Square,Montclare,1
+Lincoln Square,Near North Side,1386
+Lincoln Square,Near South Side,52
+Lincoln Square,Near West Side,519
+Lincoln Square,New City,1
+Lincoln Square,North Center,7218
+Lincoln Square,North Lawndale,23
+Lincoln Square,North Park,1089
+Lincoln Square,Norwood Park,9
+Lincoln Square,Ohare,2
+Lincoln Square,Portage Park,157
+Lincoln Square,Rogers Park,1201
+Lincoln Square,South Lawndale,8
+Lincoln Square,Uptown,11842
+Lincoln Square,Washington Park,1
+Lincoln Square,West Garfield Park,3
+Lincoln Square,West Ridge,1876
+Lincoln Square,West Town,1296
+Lincoln Square,Woodlawn,1
+Logan Square,Albany Park,580
+Logan Square,Armour Square,107
+Logan Square,Ashburn,1
+Logan Square,Austin,180
+Logan Square,Avondale,7030
+Logan Square,Belmont Cragin,677
+Logan Square,Bridgeport,65
+Logan Square,Brighton Park,13
+Logan Square,Chicago Lawn,1
+Logan Square,Douglas,10
+Logan Square,Dunning,45
+Logan Square,East Garfield Park,203
+Logan Square,Edgewater,561
+Logan Square,Edison Park,3
+Logan Square,Forest Glen,31
+Logan Square,Fuller Park,1
+Logan Square,Gage Park,1
+Logan Square,Garfield Ridge,2
+Logan Square,Grand Boulevard,5
+Logan Square,Hermosa,2084
+Logan Square,Humboldt Park,3146
+Logan Square,Hyde Park,41
+Logan Square,Irving Park,2888
+Logan Square,Jefferson Park,71
+Logan Square,Kenwood,3
+Logan Square,Lake View,11688
+Logan Square,Lincoln Park,21138
+Logan Square,Lincoln Square,1457
+Logan Square,Loop,3534
+Logan Square,Lower West Side,531
+Logan Square,Mckinley Park,13
+Logan Square,Montclare,12
+Logan Square,Near North Side,13502
+Logan Square,Near South Side,227
+Logan Square,Near West Side,6674
+Logan Square,New City,8
+Logan Square,North Center,3971
+Logan Square,North Lawndale,113
+Logan Square,North Park,194
+Logan Square,Norwood Park,40
+Logan Square,Ohare,2
+Logan Square,Portage Park,307
+Logan Square,Rogers Park,147
+Logan Square,South Lawndale,58
+Logan Square,South Shore,4
+Logan Square,Uptown,1615
+Logan Square,West Garfield Park,15
+Logan Square,West Ridge,120
+Logan Square,West Town,38806
+Logan Square,Woodlawn,4
+Loop,Albany Park,87
+Loop,Archer Heights,4
+Loop,Armour Square,3957
+Loop,Auburn Gresham,13
+Loop,Austin,50
+Loop,Avondale,378
+Loop,Belmont Cragin,27
+Loop,Beverly,1
+Loop,Bridgeport,1218
+Loop,Brighton Park,24
+Loop,Chatham,5
+Loop,Chicago Lawn,3
+Loop,Douglas,3145
+Loop,Dunning,4
+Loop,East Garfield Park,159
+Loop,East Side,16
+Loop,Edgewater,1372
+Loop,Edison Park,1
+Loop,Englewood,13
+Loop,Forest Glen,4
+Loop,Fuller Park,9
+Loop,Gage Park,9
+Loop,Garfield Ridge,9
+Loop,Grand Boulevard,287
+Loop,Greater Grand Crossing,13
+Loop,Hegewisch,1
+Loop,Hermosa,60
+Loop,Humboldt Park,161
+Loop,Hyde Park,3573
+Loop,Irving Park,268
+Loop,Jefferson Park,38
+Loop,Kenwood,644
+Loop,Lake View,16128
+Loop,Lincoln Park,37100
+Loop,Lincoln Square,566
+Loop,Logan Square,3442
+Loop,Lower West Side,4600
+Loop,Mckinley Park,170
+Loop,Montclare,1
+Loop,Morgan Park,1
+Loop,Near North Side,162839
+Loop,Near South Side,48085
+Loop,Near West Side,95785
+Loop,New City,64
+Loop,North Center,1329
+Loop,North Lawndale,152
+Loop,North Park,21
+Loop,Norwood Park,3
+Loop,Oakland,120
+Loop,Portage Park,26
+Loop,Pullman,2
+Loop,Rogers Park,283
+Loop,Roseland,3
+Loop,South Chicago,16
+Loop,South Deering,1
+Loop,South Lawndale,179
+Loop,South Shore,124
+Loop,Uptown,3690
+Loop,Washington Park,53
+Loop,West Elsdon,2
+Loop,West Englewood,2
+Loop,West Garfield Park,11
+Loop,West Lawn,4
+Loop,West Ridge,103
+Loop,West Town,20041
+Loop,Woodlawn,357
+Lower West Side,Albany Park,6
+Lower West Side,Archer Heights,6
+Lower West Side,Armour Square,1707
+Lower West Side,Ashburn,1
+Lower West Side,Auburn Gresham,33
+Lower West Side,Austin,10
+Lower West Side,Avondale,28
+Lower West Side,Belmont Cragin,9
+Lower West Side,Beverly,7
+Lower West Side,Bridgeport,2326
+Lower West Side,Brighton Park,97
+Lower West Side,Chatham,3
+Lower West Side,Chicago Lawn,5
+Lower West Side,Douglas,431
+Lower West Side,Dunning,1
+Lower West Side,East Garfield Park,45
+Lower West Side,East Side,1
+Lower West Side,Edgewater,26
+Lower West Side,Englewood,19
+Lower West Side,Forest Glen,1
+Lower West Side,Fuller Park,9
+Lower West Side,Gage Park,41
+Lower West Side,Garfield Ridge,7
+Lower West Side,Grand Boulevard,52
+Lower West Side,Hegewisch,1
+Lower West Side,Hermosa,7
+Lower West Side,Humboldt Park,74
+Lower West Side,Hyde Park,123
+Lower West Side,Irving Park,20
+Lower West Side,Jefferson Park,15
+Lower West Side,Kenwood,42
+Lower West Side,Lake View,237
+Lower West Side,Lincoln Park,383
+Lower West Side,Lincoln Square,44
+Lower West Side,Logan Square,386
+Lower West Side,Loop,4068
+Lower West Side,Mckinley Park,482
+Lower West Side,Mount Greenwood,1
+Lower West Side,Near North Side,1865
+Lower West Side,Near South Side,2516
+Lower West Side,Near West Side,14783
+Lower West Side,New City,146
+Lower West Side,North Center,47
+Lower West Side,North Lawndale,311
+Lower West Side,North Park,3
+Lower West Side,Oakland,5
+Lower West Side,Ohare,1
+Lower West Side,Portage Park,3
+Lower West Side,Rogers Park,7
+Lower West Side,South Chicago,1
+Lower West Side,South Lawndale,901
+Lower West Side,South Shore,7
+Lower West Side,Uptown,65
+Lower West Side,Washington Heights,1
+Lower West Side,Washington Park,6
+Lower West Side,West Elsdon,7
+Lower West Side,West Englewood,9
+Lower West Side,West Garfield Park,6
+Lower West Side,West Lawn,53
+Lower West Side,West Ridge,2
+Lower West Side,West Town,1452
+Lower West Side,Woodlawn,18
+Mckinley Park,Archer Heights,16
+Mckinley Park,Armour Square,147
+Mckinley Park,Ashburn,1
+Mckinley Park,Austin,3
+Mckinley Park,Avondale,4
+Mckinley Park,Bridgeport,460
+Mckinley Park,Brighton Park,637
+Mckinley Park,Chatham,1
+Mckinley Park,Chicago Lawn,8
+Mckinley Park,Douglas,92
+Mckinley Park,East Garfield Park,5
+Mckinley Park,Edgewater,2
+Mckinley Park,Englewood,1
+Mckinley Park,Fuller Park,7
+Mckinley Park,Gage Park,38
+Mckinley Park,Garfield Ridge,10
+Mckinley Park,Grand Boulevard,8
+Mckinley Park,Humboldt Park,8
+Mckinley Park,Hyde Park,24
+Mckinley Park,Irving Park,4
+Mckinley Park,Kenwood,6
+Mckinley Park,Lake View,4
+Mckinley Park,Lincoln Park,16
+Mckinley Park,Lincoln Square,1
+Mckinley Park,Logan Square,12
+Mckinley Park,Loop,205
+Mckinley Park,Lower West Side,472
+Mckinley Park,Near North Side,61
+Mckinley Park,Near South Side,101
+Mckinley Park,Near West Side,138
+Mckinley Park,New City,249
+Mckinley Park,North Center,5
+Mckinley Park,North Lawndale,8
+Mckinley Park,Rogers Park,1
+Mckinley Park,South Deering,2
+Mckinley Park,South Lawndale,36
+Mckinley Park,Washington Park,5
+Mckinley Park,West Elsdon,2
+Mckinley Park,West Englewood,5
+Mckinley Park,West Garfield Park,1
+Mckinley Park,West Lawn,33
+Mckinley Park,West Ridge,2
+Mckinley Park,West Town,56
+Mckinley Park,Woodlawn,3
+Montclare,Austin,30
+Montclare,Avondale,4
+Montclare,Belmont Cragin,111
+Montclare,Dunning,93
+Montclare,East Garfield Park,1
+Montclare,Edgewater,1
+Montclare,Hermosa,12
+Montclare,Humboldt Park,1
+Montclare,Irving Park,3
+Montclare,Lake View,6
+Montclare,Lincoln Park,3
+Montclare,Lincoln Square,1
+Montclare,Logan Square,7
+Montclare,North Center,1
+Montclare,Norwood Park,1
+Montclare,Portage Park,18
+Montclare,Uptown,2
+Montclare,West Town,4
+Morgan Park,Ashburn,6
+Morgan Park,Auburn Gresham,6
+Morgan Park,Beverly,148
+Morgan Park,Chatham,2
+Morgan Park,Chicago Lawn,1
+Morgan Park,Grand Boulevard,1
+Morgan Park,Lake View,1
+Morgan Park,Mount Greenwood,26
+Morgan Park,Pullman,2
+Morgan Park,Rogers Park,1
+Morgan Park,Roseland,45
+Morgan Park,Washington Heights,20
+Morgan Park,West Englewood,1
+Morgan Park,West Pullman,59
+Mount Greenwood,Archer Heights,2
+Mount Greenwood,Armour Square,1
+Mount Greenwood,Ashburn,7
+Mount Greenwood,Auburn Gresham,12
+Mount Greenwood,Beverly,34
+Mount Greenwood,Chatham,1
+Mount Greenwood,Chicago Lawn,1
+Mount Greenwood,Englewood,1
+Mount Greenwood,Fuller Park,1
+Mount Greenwood,Morgan Park,29
+Mount Greenwood,Roseland,6
+Mount Greenwood,Washington Heights,3
+Mount Greenwood,West Elsdon,1
+Mount Greenwood,West Lawn,1
+Mount Greenwood,West Pullman,2
+Near North Side,Albany Park,184
+Near North Side,Archer Heights,5
+Near North Side,Armour Square,1488
+Near North Side,Ashburn,2
+Near North Side,Auburn Gresham,14
+Near North Side,Austin,101
+Near North Side,Avondale,911
+Near North Side,Belmont Cragin,52
+Near North Side,Bridgeport,572
+Near North Side,Brighton Park,46
+Near North Side,Chatham,7
+Near North Side,Chicago Lawn,3
+Near North Side,Douglas,1384
+Near North Side,Dunning,12
+Near North Side,East Garfield Park,132
+Near North Side,East Side,6
+Near North Side,Edgewater,3152
+Near North Side,Edison Park,1
+Near North Side,Englewood,5
+Near North Side,Forest Glen,10
+Near North Side,Fuller Park,5
+Near North Side,Gage Park,3
+Near North Side,Garfield Ridge,8
+Near North Side,Grand Boulevard,127
+Near North Side,Greater Grand Crossing,4
+Near North Side,Hermosa,122
+Near North Side,Humboldt Park,657
+Near North Side,Hyde Park,1802
+Near North Side,Irving Park,952
+Near North Side,Jefferson Park,18
+Near North Side,Kenwood,233
+Near North Side,Lake View,51782
+Near North Side,Lincoln Park,149863
+Near North Side,Lincoln Square,1402
+Near North Side,Logan Square,14553
+Near North Side,Loop,151899
+Near North Side,Lower West Side,2016
+Near North Side,Mckinley Park,49
+Near North Side,Montclare,1
+Near North Side,Near South Side,18086
+Near North Side,Near West Side,122585
+Near North Side,New City,53
+Near North Side,North Center,3818
+Near North Side,North Lawndale,94
+Near North Side,North Park,105
+Near North Side,Norwood Park,10
+Near North Side,Oakland,74
+Near North Side,Ohare,4
+Near North Side,Portage Park,65
+Near North Side,Rogers Park,721
+Near North Side,Roseland,1
+Near North Side,South Chicago,3
+Near North Side,South Lawndale,181
+Near North Side,South Shore,73
+Near North Side,Uptown,9589
+Near North Side,Washington Park,24
+Near North Side,West Elsdon,3
+Near North Side,West Englewood,6
+Near North Side,West Garfield Park,16
+Near North Side,West Lawn,1
+Near North Side,West Ridge,140
+Near North Side,West Town,71713
+Near North Side,Woodlawn,203
+Near South Side,Albany Park,7
+Near South Side,Armour Square,4558
+Near South Side,Ashburn,2
+Near South Side,Auburn Gresham,5
+Near South Side,Austin,4
+Near South Side,Avalon Park,2
+Near South Side,Avondale,25
+Near South Side,Belmont Cragin,5
+Near South Side,Beverly,1
+Near South Side,Bridgeport,1000
+Near South Side,Brighton Park,28
+Near South Side,Calumet Heights,2
+Near South Side,Chatham,5
+Near South Side,Chicago Lawn,6
+Near South Side,Clearing,2
+Near South Side,Douglas,3849
+Near South Side,East Garfield Park,19
+Near South Side,East Side,4
+Near South Side,Edgewater,256
+Near South Side,Englewood,23
+Near South Side,Forest Glen,1
+Near South Side,Fuller Park,10
+Near South Side,Gage Park,40
+Near South Side,Garfield Ridge,5
+Near South Side,Grand Boulevard,302
+Near South Side,Greater Grand Crossing,8
+Near South Side,Hermosa,2
+Near South Side,Humboldt Park,34
+Near South Side,Hyde Park,2451
+Near South Side,Irving Park,19
+Near South Side,Jefferson Park,4
+Near South Side,Kenwood,629
+Near South Side,Lake View,1801
+Near South Side,Lincoln Park,4270
+Near South Side,Lincoln Square,66
+Near South Side,Logan Square,275
+Near South Side,Loop,50041
+Near South Side,Lower West Side,2796
+Near South Side,Mckinley Park,144
+Near South Side,Near North Side,20768
+Near South Side,Near West Side,10828
+Near South Side,New City,53
+Near South Side,North Center,99
+Near South Side,North Lawndale,62
+Near South Side,North Park,2
+Near South Side,Oakland,125
+Near South Side,Portage Park,2
+Near South Side,Rogers Park,30
+Near South Side,Roseland,2
+Near South Side,South Chicago,3
+Near South Side,South Lawndale,92
+Near South Side,South Shore,176
+Near South Side,Uptown,492
+Near South Side,Washington Park,31
+Near South Side,West Englewood,1
+Near South Side,West Ridge,11
+Near South Side,West Town,1273
+Near South Side,Woodlawn,279
+Near West Side,Albany Park,143
+Near West Side,Archer Heights,5
+Near West Side,Armour Square,2693
+Near West Side,Ashburn,6
+Near West Side,Auburn Gresham,9
+Near West Side,Austin,203
+Near West Side,Avondale,470
+Near West Side,Belmont Cragin,33
+Near West Side,Beverly,2
+Near West Side,Bridgeport,3104
+Near West Side,Brighton Park,56
+Near West Side,Chatham,2
+Near West Side,Chicago Lawn,12
+Near West Side,Clearing,2
+Near West Side,Douglas,1116
+Near West Side,Dunning,3
+Near West Side,East Garfield Park,884
+Near West Side,East Side,2
+Near West Side,Edgewater,364
+Near West Side,Edison Park,3
+Near West Side,Englewood,13
+Near West Side,Forest Glen,8
+Near West Side,Fuller Park,7
+Near West Side,Gage Park,26
+Near West Side,Garfield Ridge,7
+Near West Side,Grand Boulevard,101
+Near West Side,Greater Grand Crossing,8
+Near West Side,Hermosa,84
+Near West Side,Humboldt Park,614
+Near West Side,Hyde Park,422
+Near West Side,Irving Park,515
+Near West Side,Jefferson Park,41
+Near West Side,Kenwood,169
+Near West Side,Lake View,12006
+Near West Side,Lincoln Park,25528
+Near West Side,Lincoln Square,677
+Near West Side,Logan Square,7372
+Near West Side,Loop,91636
+Near West Side,Lower West Side,14676
+Near West Side,Mckinley Park,212
+Near West Side,Montclare,1
+Near West Side,Mount Greenwood,2
+Near West Side,Near North Side,119713
+Near West Side,Near South Side,11612
+Near West Side,New City,226
+Near West Side,North Center,2138
+Near West Side,North Lawndale,870
+Near West Side,North Park,43
+Near West Side,Norwood Park,6
+Near West Side,Oakland,71
+Near West Side,Ohare,2
+Near West Side,Portage Park,51
+Near West Side,Rogers Park,76
+Near West Side,Roseland,2
+Near West Side,South Chicago,11
+Near West Side,South Lawndale,838
+Near West Side,South Shore,42
+Near West Side,Uptown,1476
+Near West Side,Washington Heights,1
+Near West Side,Washington Park,34
+Near West Side,West Elsdon,1
+Near West Side,West Englewood,5
+Near West Side,West Garfield Park,45
+Near West Side,West Lawn,4
+Near West Side,West Ridge,15
+Near West Side,West Town,65102
+Near West Side,Woodlawn,89
+New City,Albany Park,2
+New City,Archer Heights,9
+New City,Armour Square,205
+New City,Ashburn,8
+New City,Auburn Gresham,3
+New City,Austin,1
+New City,Avalon Park,1
+New City,Beverly,1
+New City,Bridgeport,337
+New City,Brighton Park,224
+New City,Calumet Heights,1
+New City,Chatham,6
+New City,Chicago Lawn,75
+New City,Clearing,2
+New City,Douglas,38
+New City,East Garfield Park,1
+New City,Edgewater,2
+New City,Englewood,67
+New City,Fuller Park,215
+New City,Gage Park,204
+New City,Garfield Ridge,4
+New City,Grand Boulevard,93
+New City,Greater Grand Crossing,5
+New City,Humboldt Park,1
+New City,Hyde Park,36
+New City,Irving Park,1
+New City,Kenwood,23
+New City,Lake View,8
+New City,Lincoln Park,16
+New City,Logan Square,5
+New City,Loop,83
+New City,Lower West Side,108
+New City,Mckinley Park,237
+New City,Mount Greenwood,1
+New City,Near North Side,22
+New City,Near South Side,30
+New City,Near West Side,221
+New City,North Center,1
+New City,North Lawndale,1
+New City,Oakland,7
+New City,Rogers Park,1
+New City,Roseland,1
+New City,South Deering,1
+New City,South Lawndale,20
+New City,South Shore,6
+New City,Uptown,1
+New City,Washington Heights,7
+New City,Washington Park,8
+New City,West Elsdon,4
+New City,West Englewood,62
+New City,West Garfield Park,2
+New City,West Lawn,2
+New City,West Pullman,1
+New City,West Town,42
+New City,Woodlawn,30
+North Center,Albany Park,559
+North Center,Archer Heights,1
+North Center,Armour Square,8
+North Center,Austin,6
+North Center,Avondale,1565
+North Center,Belmont Cragin,22
+North Center,Bridgeport,15
+North Center,Douglas,14
+North Center,Dunning,18
+North Center,East Garfield Park,11
+North Center,Edgewater,1740
+North Center,Edison Park,3
+North Center,Forest Glen,18
+North Center,Fuller Park,1
+North Center,Hermosa,37
+North Center,Humboldt Park,110
+North Center,Hyde Park,13
+North Center,Irving Park,2758
+North Center,Jefferson Park,41
+North Center,Kenwood,1
+North Center,Lake View,23106
+North Center,Lincoln Park,7706
+North Center,Lincoln Square,6863
+North Center,Logan Square,3827
+North Center,Loop,1338
+North Center,Lower West Side,40
+North Center,Mckinley Park,4
+North Center,Montclare,2
+North Center,Near North Side,3535
+North Center,Near South Side,91
+North Center,Near West Side,1602
+North Center,North Lawndale,16
+North Center,North Park,260
+North Center,Norwood Park,5
+North Center,Ohare,1
+North Center,Portage Park,106
+North Center,Rogers Park,362
+North Center,South Lawndale,6
+North Center,South Shore,2
+North Center,Uptown,4517
+North Center,West Garfield Park,2
+North Center,West Ridge,241
+North Center,West Town,3490
+North Center,Woodlawn,1
+North Lawndale,Albany Park,1
+North Lawndale,Archer Heights,1
+North Lawndale,Armour Square,17
+North Lawndale,Ashburn,2
+North Lawndale,Auburn Gresham,1
+North Lawndale,Austin,60
+North Lawndale,Avondale,11
+North Lawndale,Belmont Cragin,1
+North Lawndale,Beverly,1
+North Lawndale,Bridgeport,21
+North Lawndale,Brighton Park,10
+North Lawndale,Douglas,8
+North Lawndale,Dunning,2
+North Lawndale,East Garfield Park,339
+North Lawndale,Edgewater,16
+North Lawndale,Englewood,1
+North Lawndale,Gage Park,4
+North Lawndale,Grand Boulevard,1
+North Lawndale,Hermosa,10
+North Lawndale,Humboldt Park,52
+North Lawndale,Hyde Park,4
+North Lawndale,Irving Park,12
+North Lawndale,Jefferson Park,1
+North Lawndale,Kenwood,4
+North Lawndale,Lake View,44
+North Lawndale,Lincoln Park,77
+North Lawndale,Lincoln Square,12
+North Lawndale,Logan Square,108
+North Lawndale,Loop,152
+North Lawndale,Lower West Side,294
+North Lawndale,Mckinley Park,5
+North Lawndale,Near North Side,139
+North Lawndale,Near South Side,37
+North Lawndale,Near West Side,815
+North Lawndale,New City,4
+North Lawndale,North Center,12
+North Lawndale,North Park,2
+North Lawndale,Ohare,1
+North Lawndale,Portage Park,2
+North Lawndale,Rogers Park,31
+North Lawndale,South Lawndale,794
+North Lawndale,Uptown,9
+North Lawndale,West Englewood,4
+North Lawndale,West Garfield Park,115
+North Lawndale,West Lawn,1
+North Lawndale,West Ridge,6
+North Lawndale,West Town,353
+North Park,Albany Park,1000
+North Park,Austin,4
+North Park,Avondale,92
+North Park,Belmont Cragin,5
+North Park,Bridgeport,1
+North Park,Douglas,2
+North Park,Dunning,3
+North Park,East Garfield Park,13
+North Park,Edgewater,329
+North Park,Forest Glen,161
+North Park,Hermosa,12
+North Park,Humboldt Park,9
+North Park,Hyde Park,3
+North Park,Irving Park,260
+North Park,Jefferson Park,74
+North Park,Kenwood,2
+North Park,Lake View,270
+North Park,Lincoln Park,113
+North Park,Lincoln Square,1072
+North Park,Logan Square,198
+North Park,Loop,23
+North Park,Lower West Side,3
+North Park,Mckinley Park,1
+North Park,Near North Side,82
+North Park,Near South Side,3
+North Park,Near West Side,37
+North Park,North Center,188
+North Park,Norwood Park,15
+North Park,Ohare,1
+North Park,Portage Park,74
+North Park,Rogers Park,212
+North Park,Uptown,287
+North Park,West Ridge,727
+North Park,West Town,51
+North Park,Woodlawn,1
+Norwood Park,Albany Park,32
+Norwood Park,Austin,1
+Norwood Park,Avondale,3
+Norwood Park,Belmont Cragin,12
+Norwood Park,Dunning,28
+Norwood Park,Edgewater,4
+Norwood Park,Edison Park,68
+Norwood Park,Forest Glen,58
+Norwood Park,Irving Park,27
+Norwood Park,Jefferson Park,388
+Norwood Park,Lake View,22
+Norwood Park,Lincoln Park,7
+Norwood Park,Lincoln Square,9
+Norwood Park,Logan Square,34
+Norwood Park,Loop,3
+Norwood Park,Lower West Side,1
+Norwood Park,Montclare,3
+Norwood Park,Near North Side,19
+Norwood Park,Near West Side,6
+Norwood Park,North Center,8
+Norwood Park,North Park,7
+Norwood Park,Ohare,66
+Norwood Park,Portage Park,40
+Norwood Park,Rogers Park,4
+Norwood Park,Uptown,11
+Norwood Park,West Ridge,11
+Norwood Park,West Town,8
+Oakland,Armour Square,84
+Oakland,Bridgeport,14
+Oakland,Calumet Heights,1
+Oakland,Douglas,390
+Oakland,Edgewater,3
+Oakland,Englewood,2
+Oakland,Fuller Park,6
+Oakland,Grand Boulevard,124
+Oakland,Greater Grand Crossing,1
+Oakland,Hyde Park,134
+Oakland,Kenwood,160
+Oakland,Lake View,16
+Oakland,Lincoln Park,8
+Oakland,Logan Square,1
+Oakland,Loop,114
+Oakland,Lower West Side,20
+Oakland,Near North Side,40
+Oakland,Near South Side,96
+Oakland,Near West Side,57
+Oakland,New City,7
+Oakland,North Center,1
+Oakland,Rogers Park,1
+Oakland,South Chicago,3
+Oakland,South Shore,8
+Oakland,Uptown,1
+Oakland,Washington Park,4
+Oakland,West Englewood,6
+Oakland,West Town,10
+Oakland,Woodlawn,67
+Ohare,Albany Park,1
+Ohare,Austin,1
+Ohare,Avondale,1
+Ohare,Belmont Cragin,35
+Ohare,Dunning,30
+Ohare,Edgewater,1
+Ohare,Edison Park,4
+Ohare,Irving Park,7
+Ohare,Jefferson Park,20
+Ohare,Lake View,2
+Ohare,Lincoln Park,2
+Ohare,Lincoln Square,1
+Ohare,Logan Square,1
+Ohare,Loop,1
+Ohare,Near North Side,1
+Ohare,Near South Side,1
+Ohare,Near West Side,1
+Ohare,North Park,1
+Ohare,Norwood Park,71
+Ohare,Portage Park,11
+Ohare,West Ridge,1
+Portage Park,Albany Park,170
+Portage Park,Armour Square,1
+Portage Park,Austin,81
+Portage Park,Avondale,256
+Portage Park,Belmont Cragin,286
+Portage Park,Bridgeport,2
+Portage Park,Brighton Park,1
+Portage Park,Dunning,293
+Portage Park,Edgewater,56
+Portage Park,Edison Park,5
+Portage Park,Forest Glen,45
+Portage Park,Hermosa,82
+Portage Park,Humboldt Park,26
+Portage Park,Hyde Park,1
+Portage Park,Irving Park,1470
+Portage Park,Jefferson Park,649
+Portage Park,Kenwood,1
+Portage Park,Lake View,225
+Portage Park,Lincoln Park,69
+Portage Park,Lincoln Square,125
+Portage Park,Logan Square,363
+Portage Park,Loop,20
+Portage Park,Lower West Side,3
+Portage Park,Montclare,20
+Portage Park,Near North Side,69
+Portage Park,Near South Side,2
+Portage Park,Near West Side,42
+Portage Park,North Center,80
+Portage Park,North Lawndale,3
+Portage Park,North Park,94
+Portage Park,Norwood Park,50
+Portage Park,Ohare,12
+Portage Park,Rogers Park,22
+Portage Park,South Lawndale,20
+Portage Park,Uptown,121
+Portage Park,West Ridge,18
+Portage Park,West Town,156
+Pullman,Auburn Gresham,2
+Pullman,Avalon Park,4
+Pullman,Beverly,3
+Pullman,Burnside,3
+Pullman,Calumet Heights,9
+Pullman,Chatham,29
+Pullman,Douglas,1
+Pullman,Gage Park,1
+Pullman,Greater Grand Crossing,2
+Pullman,Hegewisch,1
+Pullman,Hyde Park,3
+Pullman,Morgan Park,4
+Pullman,Riverdale,5
+Pullman,Roseland,164
+Pullman,South Chicago,3
+Pullman,South Deering,16
+Pullman,South Shore,2
+Pullman,Washington Heights,2
+Pullman,West Pullman,27
+Pullman,Woodlawn,4
+Riverdale,Ashburn,2
+Riverdale,Hegewisch,1
+Riverdale,Hyde Park,2
+Riverdale,Pullman,1
+Riverdale,Roseland,1
+Riverdale,South Deering,2
+Riverdale,Washington Heights,2
+Riverdale,West Pullman,9
+Rogers Park,Albany Park,147
+Rogers Park,Armour Square,3
+Rogers Park,Ashburn,1
+Rogers Park,Auburn Gresham,1
+Rogers Park,Austin,3
+Rogers Park,Avondale,37
+Rogers Park,Belmont Cragin,8
+Rogers Park,Bridgeport,2
+Rogers Park,Chatham,1
+Rogers Park,Douglas,8
+Rogers Park,Dunning,2
+Rogers Park,East Garfield Park,1
+Rogers Park,Edgewater,6232
+Rogers Park,Englewood,1
+Rogers Park,Forest Glen,16
+Rogers Park,Grand Boulevard,3
+Rogers Park,Greater Grand Crossing,1
+Rogers Park,Hermosa,36
+Rogers Park,Humboldt Park,13
+Rogers Park,Hyde Park,10
+Rogers Park,Irving Park,223
+Rogers Park,Jefferson Park,7
+Rogers Park,Lake View,1597
+Rogers Park,Lincoln Park,913
+Rogers Park,Lincoln Square,1338
+Rogers Park,Logan Square,146
+Rogers Park,Loop,249
+Rogers Park,Lower West Side,6
+Rogers Park,Near North Side,587
+Rogers Park,Near South Side,45
+Rogers Park,Near West Side,54
+Rogers Park,North Center,387
+Rogers Park,North Lawndale,37
+Rogers Park,North Park,225
+Rogers Park,Norwood Park,4
+Rogers Park,Oakland,2
+Rogers Park,Ohare,1
+Rogers Park,Portage Park,26
+Rogers Park,South Lawndale,16
+Rogers Park,South Shore,2
+Rogers Park,Uptown,2120
+Rogers Park,Washington Heights,1
+Rogers Park,West Ridge,3988
+Rogers Park,West Town,113
+Rogers Park,Woodlawn,4
+Roseland,Armour Square,2
+Roseland,Ashburn,2
+Roseland,Auburn Gresham,31
+Roseland,Avalon Park,2
+Roseland,Beverly,34
+Roseland,Brighton Park,3
+Roseland,Burnside,25
+Roseland,Calumet Heights,3
+Roseland,Chatham,69
+Roseland,Chicago Lawn,3
+Roseland,Douglas,1
+Roseland,East Side,6
+Roseland,Englewood,3
+Roseland,Fuller Park,1
+Roseland,Greater Grand Crossing,16
+Roseland,Hegewisch,5
+Roseland,Hyde Park,1
+Roseland,Kenwood,1
+Roseland,Loop,1
+Roseland,Morgan Park,37
+Roseland,Mount Greenwood,2
+Roseland,Near North Side,1
+Roseland,Near West Side,1
+Roseland,New City,2
+Roseland,North Lawndale,2
+Roseland,Pullman,179
+Roseland,Riverdale,3
+Roseland,South Chicago,8
+Roseland,South Deering,26
+Roseland,South Lawndale,9
+Roseland,South Shore,6
+Roseland,Washington Heights,207
+Roseland,Washington Park,1
+Roseland,West Englewood,2
+Roseland,West Lawn,2
+Roseland,West Pullman,87
+Roseland,West Town,1
+Roseland,Woodlawn,9
+South Chicago,Armour Square,1
+South Chicago,Ashburn,5
+South Chicago,Auburn Gresham,2
+South Chicago,Avalon Park,29
+South Chicago,Bridgeport,1
+South Chicago,Burnside,1
+South Chicago,Calumet Heights,18
+South Chicago,Chatham,21
+South Chicago,Chicago Lawn,2
+South Chicago,Douglas,1
+South Chicago,East Side,131
+South Chicago,Edgewater,1
+South Chicago,Englewood,1
+South Chicago,Grand Boulevard,4
+South Chicago,Greater Grand Crossing,9
+South Chicago,Hegewisch,1
+South Chicago,Hyde Park,70
+South Chicago,Kenwood,2
+South Chicago,Lake View,2
+South Chicago,Lincoln Square,1
+South Chicago,Logan Square,1
+South Chicago,Loop,14
+South Chicago,Near North Side,15
+South Chicago,Near South Side,1
+South Chicago,Near West Side,5
+South Chicago,Oakland,2
+South Chicago,Pullman,3
+South Chicago,Roseland,2
+South Chicago,South Deering,87
+South Chicago,South Shore,231
+South Chicago,Washington Park,4
+South Chicago,West Town,3
+South Chicago,Woodlawn,38
+South Deering,Ashburn,2
+South Deering,Auburn Gresham,3
+South Deering,Avalon Park,5
+South Deering,Beverly,2
+South Deering,Bridgeport,1
+South Deering,Calumet Heights,22
+South Deering,Chatham,14
+South Deering,Douglas,1
+South Deering,East Side,45
+South Deering,Englewood,1
+South Deering,Greater Grand Crossing,3
+South Deering,Hegewisch,4
+South Deering,Hyde Park,1
+South Deering,Kenwood,1
+South Deering,Pullman,12
+South Deering,Riverdale,2
+South Deering,Roseland,18
+South Deering,South Chicago,78
+South Deering,South Shore,98
+South Deering,Washington Heights,3
+South Deering,West Pullman,1
+South Deering,Woodlawn,15
+South Lawndale,Albany Park,1
+South Lawndale,Archer Heights,25
+South Lawndale,Armour Square,60
+South Lawndale,Ashburn,5
+South Lawndale,Austin,19
+South Lawndale,Avondale,9
+South Lawndale,Belmont Cragin,3
+South Lawndale,Bridgeport,69
+South Lawndale,Brighton Park,83
+South Lawndale,Chatham,1
+South Lawndale,Chicago Lawn,7
+South Lawndale,Douglas,60
+South Lawndale,East Garfield Park,104
+South Lawndale,Edgewater,8
+South Lawndale,Englewood,1
+South Lawndale,Gage Park,11
+South Lawndale,Garfield Ridge,25
+South Lawndale,Grand Boulevard,10
+South Lawndale,Hermosa,2
+South Lawndale,Humboldt Park,32
+South Lawndale,Hyde Park,13
+South Lawndale,Irving Park,5
+South Lawndale,Kenwood,2
+South Lawndale,Lake View,26
+South Lawndale,Lincoln Park,103
+South Lawndale,Lincoln Square,13
+South Lawndale,Logan Square,58
+South Lawndale,Loop,139
+South Lawndale,Lower West Side,632
+South Lawndale,Mckinley Park,39
+South Lawndale,Morgan Park,1
+South Lawndale,Near North Side,307
+South Lawndale,Near South Side,89
+South Lawndale,Near West Side,843
+South Lawndale,New City,20
+South Lawndale,North Center,8
+South Lawndale,North Lawndale,686
+South Lawndale,North Park,2
+South Lawndale,Oakland,2
+South Lawndale,Portage Park,14
+South Lawndale,Rogers Park,8
+South Lawndale,South Chicago,1
+South Lawndale,Uptown,23
+South Lawndale,Washington Park,1
+South Lawndale,West Elsdon,5
+South Lawndale,West Garfield Park,4
+South Lawndale,West Lawn,2
+South Lawndale,West Pullman,1
+South Lawndale,West Ridge,2
+South Lawndale,West Town,287
+South Lawndale,Woodlawn,4
+South Shore,Albany Park,1
+South Shore,Armour Square,4
+South Shore,Ashburn,4
+South Shore,Auburn Gresham,8
+South Shore,Avalon Park,46
+South Shore,Avondale,4
+South Shore,Bridgeport,5
+South Shore,Burnside,2
+South Shore,Calumet Heights,12
+South Shore,Chatham,74
+South Shore,Chicago Lawn,5
+South Shore,Douglas,43
+South Shore,East Side,30
+South Shore,Edgewater,18
+South Shore,Englewood,7
+South Shore,Forest Glen,1
+South Shore,Fuller Park,5
+South Shore,Gage Park,2
+South Shore,Grand Boulevard,34
+South Shore,Greater Grand Crossing,238
+South Shore,Hegewisch,1
+South Shore,Hyde Park,706
+South Shore,Kenwood,67
+South Shore,Lake View,8
+South Shore,Lincoln Park,13
+South Shore,Logan Square,1
+South Shore,Loop,119
+South Shore,Lower West Side,4
+South Shore,Near North Side,54
+South Shore,Near South Side,143
+South Shore,Near West Side,42
+South Shore,New City,18
+South Shore,Oakland,8
+South Shore,Ohare,1
+South Shore,Pullman,4
+South Shore,Rogers Park,1
+South Shore,Roseland,8
+South Shore,South Chicago,279
+South Shore,South Deering,76
+South Shore,South Lawndale,1
+South Shore,Uptown,3
+South Shore,Washington Heights,4
+South Shore,Washington Park,29
+South Shore,West Englewood,5
+South Shore,West Pullman,1
+South Shore,West Ridge,2
+South Shore,West Town,7
+South Shore,Woodlawn,531
+Uptown,Albany Park,625
+Uptown,Armour Square,45
+Uptown,Austin,6
+Uptown,Avondale,437
+Uptown,Belmont Cragin,24
+Uptown,Bridgeport,52
+Uptown,Brighton Park,3
+Uptown,Douglas,39
+Uptown,Dunning,10
+Uptown,East Garfield Park,13
+Uptown,Edgewater,18027
+Uptown,Edison Park,3
+Uptown,Englewood,1
+Uptown,Forest Glen,33
+Uptown,Garfield Ridge,1
+Uptown,Grand Boulevard,13
+Uptown,Hermosa,65
+Uptown,Humboldt Park,44
+Uptown,Hyde Park,100
+Uptown,Irving Park,1358
+Uptown,Jefferson Park,122
+Uptown,Kenwood,18
+Uptown,Lake View,53716
+Uptown,Lincoln Park,13179
+Uptown,Lincoln Square,12502
+Uptown,Logan Square,1553
+Uptown,Loop,2706
+Uptown,Lower West Side,52
+Uptown,Mckinley Park,5
+Uptown,Near North Side,8375
+Uptown,Near South Side,538
+Uptown,Near West Side,1251
+Uptown,New City,1
+Uptown,North Center,4480
+Uptown,North Lawndale,8
+Uptown,North Park,379
+Uptown,Norwood Park,28
+Uptown,Oakland,3
+Uptown,Ohare,1
+Uptown,Portage Park,139
+Uptown,Rogers Park,2378
+Uptown,South Lawndale,10
+Uptown,South Shore,11
+Uptown,Washington Park,2
+Uptown,West Garfield Park,7
+Uptown,West Ridge,759
+Uptown,West Town,1804
+Uptown,Woodlawn,10
+Washington Heights,Ashburn,5
+Washington Heights,Auburn Gresham,42
+Washington Heights,Belmont Cragin,1
+Washington Heights,Beverly,93
+Washington Heights,Burnside,1
+Washington Heights,Calumet Heights,1
+Washington Heights,Chatham,31
+Washington Heights,Chicago Lawn,1
+Washington Heights,East Garfield Park,1
+Washington Heights,Englewood,4
+Washington Heights,Fuller Park,1
+Washington Heights,Grand Boulevard,2
+Washington Heights,Greater Grand Crossing,2
+Washington Heights,Morgan Park,17
+Washington Heights,Mount Greenwood,1
+Washington Heights,Near West Side,1
+Washington Heights,New City,9
+Washington Heights,North Lawndale,1
+Washington Heights,Portage Park,1
+Washington Heights,Pullman,3
+Washington Heights,Riverdale,2
+Washington Heights,Roseland,199
+Washington Heights,South Chicago,1
+Washington Heights,South Shore,4
+Washington Heights,West Englewood,3
+Washington Heights,West Pullman,22
+Washington Heights,Woodlawn,2
+Washington Park,Armour Square,4
+Washington Park,Ashburn,1
+Washington Park,Avalon Park,1
+Washington Park,Bridgeport,15
+Washington Park,Brighton Park,1
+Washington Park,Calumet Heights,1
+Washington Park,Chatham,10
+Washington Park,Douglas,66
+Washington Park,Edgewater,1
+Washington Park,Englewood,74
+Washington Park,Fuller Park,75
+Washington Park,Gage Park,7
+Washington Park,Grand Boulevard,179
+Washington Park,Greater Grand Crossing,30
+Washington Park,Hyde Park,1447
+Washington Park,Kenwood,162
+Washington Park,Lake View,2
+Washington Park,Lincoln Park,3
+Washington Park,Loop,40
+Washington Park,Lower West Side,2
+Washington Park,Mckinley Park,2
+Washington Park,Near North Side,20
+Washington Park,Near South Side,28
+Washington Park,Near West Side,19
+Washington Park,New City,12
+Washington Park,Oakland,3
+Washington Park,Roseland,2
+Washington Park,South Chicago,3
+Washington Park,South Lawndale,1
+Washington Park,South Shore,23
+Washington Park,Uptown,2
+Washington Park,Washington Heights,6
+Washington Park,West Englewood,14
+Washington Park,West Town,9
+Washington Park,Woodlawn,503
+West Elsdon,Archer Heights,137
+West Elsdon,Ashburn,1
+West Elsdon,Bridgeport,3
+West Elsdon,Brighton Park,18
+West Elsdon,Calumet Heights,1
+West Elsdon,Chicago Lawn,17
+West Elsdon,Clearing,15
+West Elsdon,East Garfield Park,1
+West Elsdon,Gage Park,68
+West Elsdon,Garfield Ridge,35
+West Elsdon,Hyde Park,1
+West Elsdon,Mckinley Park,1
+West Elsdon,Near West Side,1
+West Elsdon,New City,2
+West Elsdon,South Lawndale,3
+West Elsdon,Washington Park,1
+West Elsdon,West Lawn,100
+West Elsdon,West Town,1
+West Elsdon,Woodlawn,2
+West Englewood,Armour Square,4
+West Englewood,Ashburn,7
+West Englewood,Auburn Gresham,188
+West Englewood,Beverly,3
+West Englewood,Bridgeport,9
+West Englewood,Brighton Park,1
+West Englewood,Chatham,11
+West Englewood,Chicago Lawn,58
+West Englewood,East Garfield Park,2
+West Englewood,Englewood,107
+West Englewood,Fuller Park,9
+West Englewood,Gage Park,25
+West Englewood,Garfield Ridge,1
+West Englewood,Grand Boulevard,3
+West Englewood,Greater Grand Crossing,19
+West Englewood,Hyde Park,29
+West Englewood,Kenwood,2
+West Englewood,Loop,2
+West Englewood,Lower West Side,4
+West Englewood,Mckinley Park,3
+West Englewood,Near North Side,4
+West Englewood,Near West Side,15
+West Englewood,New City,37
+West Englewood,North Lawndale,1
+West Englewood,Oakland,5
+West Englewood,Rogers Park,1
+West Englewood,Roseland,1
+West Englewood,South Lawndale,3
+West Englewood,South Shore,5
+West Englewood,Washington Heights,2
+West Englewood,Washington Park,7
+West Englewood,West Lawn,4
+West Englewood,West Pullman,1
+West Englewood,West Town,1
+West Englewood,Woodlawn,11
+West Garfield Park,Albany Park,2
+West Garfield Park,Austin,102
+West Garfield Park,Avondale,1
+West Garfield Park,Belmont Cragin,14
+West Garfield Park,Chicago Lawn,1
+West Garfield Park,East Garfield Park,66
+West Garfield Park,Edgewater,4
+West Garfield Park,Hermosa,6
+West Garfield Park,Humboldt Park,84
+West Garfield Park,Irving Park,2
+West Garfield Park,Lake View,4
+West Garfield Park,Lincoln Park,3
+West Garfield Park,Lincoln Square,2
+West Garfield Park,Logan Square,16
+West Garfield Park,Loop,5
+West Garfield Park,Lower West Side,3
+West Garfield Park,Mckinley Park,1
+West Garfield Park,Near North Side,9
+West Garfield Park,Near South Side,2
+West Garfield Park,Near West Side,34
+West Garfield Park,New City,1
+West Garfield Park,North Lawndale,86
+West Garfield Park,Portage Park,2
+West Garfield Park,Rogers Park,1
+West Garfield Park,South Lawndale,8
+West Garfield Park,Uptown,2
+West Garfield Park,West Lawn,1
+West Garfield Park,West Ridge,1
+West Garfield Park,West Town,21
+West Lawn,Archer Heights,58
+West Lawn,Armour Square,1
+West Lawn,Ashburn,60
+West Lawn,Auburn Gresham,12
+West Lawn,Belmont Cragin,1
+West Lawn,Bridgeport,1
+West Lawn,Brighton Park,14
+West Lawn,Chicago Lawn,60
+West Lawn,Clearing,27
+West Lawn,Douglas,2
+West Lawn,East Garfield Park,3
+West Lawn,Englewood,1
+West Lawn,Fuller Park,1
+West Lawn,Gage Park,46
+West Lawn,Garfield Ridge,260
+West Lawn,Greater Grand Crossing,1
+West Lawn,Hyde Park,2
+West Lawn,Loop,2
+West Lawn,Lower West Side,87
+West Lawn,Mckinley Park,21
+West Lawn,Morgan Park,1
+West Lawn,Near North Side,2
+West Lawn,Near South Side,1
+West Lawn,Near West Side,3
+West Lawn,New City,5
+West Lawn,Roseland,2
+West Lawn,South Lawndale,2
+West Lawn,West Elsdon,65
+West Lawn,West Englewood,8
+West Lawn,West Garfield Park,1
+West Lawn,West Town,3
+West Pullman,Ashburn,1
+West Pullman,Auburn Gresham,2
+West Pullman,Beverly,6
+West Pullman,Burnside,1
+West Pullman,Chatham,4
+West Pullman,East Side,1
+West Pullman,Greater Grand Crossing,2
+West Pullman,Kenwood,2
+West Pullman,Morgan Park,64
+West Pullman,Pullman,21
+West Pullman,Riverdale,19
+West Pullman,Roseland,54
+West Pullman,South Chicago,1
+West Pullman,South Deering,4
+West Pullman,South Shore,1
+West Pullman,Washington Heights,25
+West Pullman,West Englewood,1
+West Pullman,West Lawn,1
+West Ridge,Albany Park,160
+West Ridge,Archer Heights,1
+West Ridge,Armour Square,4
+West Ridge,Austin,4
+West Ridge,Avondale,49
+West Ridge,Belmont Cragin,3
+West Ridge,Dunning,2
+West Ridge,East Garfield Park,1
+West Ridge,Edgewater,2739
+West Ridge,Forest Glen,42
+West Ridge,Hermosa,2
+West Ridge,Humboldt Park,6
+West Ridge,Hyde Park,3
+West Ridge,Irving Park,153
+West Ridge,Jefferson Park,23
+West Ridge,Lake View,555
+West Ridge,Lincoln Park,164
+West Ridge,Lincoln Square,1609
+West Ridge,Logan Square,127
+West Ridge,Loop,124
+West Ridge,Montclare,1
+West Ridge,Near North Side,179
+West Ridge,Near South Side,9
+West Ridge,Near West Side,25
+West Ridge,North Center,213
+West Ridge,North Park,780
+West Ridge,Norwood Park,8
+West Ridge,Ohare,3
+West Ridge,Portage Park,10
+West Ridge,Rogers Park,3627
+West Ridge,South Lawndale,1
+West Ridge,South Shore,2
+West Ridge,Uptown,742
+West Ridge,West Garfield Park,2
+West Ridge,West Town,76
+West Ridge,Woodlawn,2
+West Town,Albany Park,353
+West Town,Archer Heights,10
+West Town,Armour Square,295
+West Town,Ashburn,6
+West Town,Austin,259
+West Town,Avondale,2045
+West Town,Belmont Cragin,130
+West Town,Beverly,1
+West Town,Bridgeport,366
+West Town,Brighton Park,15
+West Town,Chicago Lawn,5
+West Town,Clearing,12
+West Town,Douglas,91
+West Town,Dunning,17
+West Town,East Garfield Park,669
+West Town,East Side,2
+West Town,Edgewater,645
+West Town,Edison Park,1
+West Town,Englewood,8
+West Town,Forest Glen,10
+West Town,Fuller Park,2
+West Town,Gage Park,5
+West Town,Garfield Ridge,8
+West Town,Grand Boulevard,41
+West Town,Hermosa,456
+West Town,Humboldt Park,3751
+West Town,Hyde Park,105
+West Town,Irving Park,1203
+West Town,Jefferson Park,41
+West Town,Kenwood,23
+West Town,Lake View,14254
+West Town,Lincoln Park,25111
+West Town,Lincoln Square,1332
+West Town,Logan Square,39888
+West Town,Loop,21410
+West Town,Lower West Side,1579
+West Town,Mckinley Park,60
+West Town,Montclare,5
+West Town,Near North Side,67325
+West Town,Near South Side,1255
+West Town,Near West Side,60568
+West Town,New City,73
+West Town,North Center,3650
+West Town,North Lawndale,398
+West Town,North Park,33
+West Town,Norwood Park,10
+West Town,Oakland,2
+West Town,Ohare,7
+West Town,Portage Park,156
+West Town,Rogers Park,158
+West Town,South Chicago,4
+West Town,South Lawndale,333
+West Town,South Shore,7
+West Town,Uptown,1851
+West Town,Washington Park,4
+West Town,West Elsdon,2
+West Town,West Englewood,2
+West Town,West Garfield Park,33
+West Town,West Lawn,5
+West Town,West Ridge,77
+West Town,Woodlawn,7
+Woodlawn,Armour Square,30
+Woodlawn,Ashburn,4
+Woodlawn,Auburn Gresham,4
+Woodlawn,Avalon Park,4
+Woodlawn,Avondale,1
+Woodlawn,Beverly,1
+Woodlawn,Bridgeport,22
+Woodlawn,Brighton Park,1
+Woodlawn,Burnside,4
+Woodlawn,Calumet Heights,7
+Woodlawn,Chatham,41
+Woodlawn,Chicago Lawn,5
+Woodlawn,Douglas,235
+Woodlawn,East Side,8
+Woodlawn,Edgewater,42
+Woodlawn,Englewood,155
+Woodlawn,Fuller Park,27
+Woodlawn,Gage Park,3
+Woodlawn,Garfield Ridge,2
+Woodlawn,Grand Boulevard,181
+Woodlawn,Greater Grand Crossing,140
+Woodlawn,Humboldt Park,2
+Woodlawn,Hyde Park,25244
+Woodlawn,Kenwood,635
+Woodlawn,Lake View,22
+Woodlawn,Lincoln Park,32
+Woodlawn,Logan Square,6
+Woodlawn,Loop,369
+Woodlawn,Lower West Side,27
+Woodlawn,Near North Side,200
+Woodlawn,Near South Side,305
+Woodlawn,Near West Side,54
+Woodlawn,New City,17
+Woodlawn,Oakland,47
+Woodlawn,Rogers Park,5
+Woodlawn,Roseland,7
+Woodlawn,South Chicago,41
+Woodlawn,South Deering,6
+Woodlawn,South Lawndale,4
+Woodlawn,South Shore,604
+Woodlawn,Uptown,12
+Woodlawn,Washington Heights,4
+Woodlawn,Washington Park,398
+Woodlawn,West Englewood,11
+Woodlawn,West Ridge,3
+Woodlawn,West Town,6

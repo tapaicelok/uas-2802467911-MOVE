@@ -1,0 +1,3 @@
+status,actual_signals,predicted_signals,correct_signals,precision_pct,recall_pct
+Potential Surplus,3441,440,275,62.5,7.991862830572508
+Potential Deficit,3534,321,216,67.28971962616822,6.112054329371817
