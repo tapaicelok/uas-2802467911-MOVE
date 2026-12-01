@@ -1,0 +1,330 @@
+/* =========================================
+   MOVE — BEYOND THE RIDE
+   Global Dashboard Design System
+   ========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* 01. COLOR PALETTE */
+
+:root {
+    --navy: #142E3D;
+    --teal: #267C89;
+    --sage: #78A99B;
+    --amber: #D8AA64;
+    --coral: #CA796D;
+    --slate: #64748B;
+    --background: #F5F7FA;
+    --white: #FFFFFF;
+    --border: #E2E8F0;
+}
+
+/* 02. GLOBAL LAYOUT */
+
+.stApp {
+    background-color: var(--background);
+    color: var(--navy);
+    font-family: 'Inter', sans-serif;
+}
+
+html, body, [data-testid="stAppViewContainer"] {
+    font-family: 'Inter', sans-serif;
+}
+
+[data-testid="stMainBlockContainer"],
+.block-container {
+    max-width: 1440px;
+    padding: 2rem 3rem 3rem;
+}
+
+/* 03. TYPOGRAPHY */
+
+h1, h2, h3, h4 {
+    font-family: 'Inter', sans-serif;
+    color: var(--navy);
+    letter-spacing: -0.035em;
+}
+
+h1 {
+    font-size: 42px;
+    font-weight: 800;
+}
+
+h2 {
+    font-size: 27px;
+    font-weight: 700;
+}
+
+h3 {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+p {
+    line-height: 1.7;
+}
+
+small {
+    color: var(--slate);
+}
+
+/* 04. BRAND HEADER */
+
+.brand-header {
+    background: var(--navy);
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin-bottom: 20px;
+}
+
+.brand-name {
+    color: var(--white);
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.brand-accent {
+    color: var(--sage);
+}
+
+.brand-subtitle {
+    color: #B5D4DA;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    margin-top: 5px;
+}
+
+/* 05. HERO SECTION */
+
+.hero {
+    padding: 28px 0 24px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--teal);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.hero-title {
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 800;
+    color: var(--navy);
+    letter-spacing: -2px;
+    line-height: 1.15;
+    margin-bottom: 14px;
+}
+
+.hero-description {
+    font-size: 15px;
+    color: var(--slate);
+    line-height: 1.7;
+    max-width: 850px;
+}
+
+/* 06. KPI CARDS */
+
+.kpi-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px 24px;
+    min-height: 150px;
+    box-sizing: border-box;
+    height: 100%;
+}
+
+.kpi-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--slate);
+    margin-bottom: 12px;
+}
+
+.kpi-value {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--navy);
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.kpi-caption {
+    color: var(--slate);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* 07. ANALYTICAL SECTIONS */
+
+.section-header {
+    margin-top: 36px;
+    margin-bottom: 20px;
+}
+
+.section-number {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--teal);
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.section-title {
+    font-size: 27px;
+    font-weight: 700;
+    color: var(--navy);
+    letter-spacing: -0.8px;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    font-size: 14px;
+    color: var(--slate);
+    line-height: 1.6;
+}
+
+/* 08. CHART CONTAINERS */
+
+[data-testid="stPlotlyChart"] {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* 09. KEY QUESTION */
+
+.key-question {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--teal);
+    margin: 10px 0 20px;
+}
+
+/* 10. KEY FINDINGS */
+
+.insight {
+    border-left: 3px solid var(--teal);
+    padding: 12px 20px;
+    margin: 22px 0 36px;
+}
+
+.insight-label {
+    color: var(--teal);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.insight-title {
+    color: var(--navy);
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.insight-description {
+    color: var(--navy);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.business-implication {
+    color: var(--slate);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 12px;
+}
+
+/* 11. INTERACTIVE CONTROLS */
+
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+    min-height: 42px;
+    transition: background-color 0.15s ease;
+}
+
+.stButton > button:hover {
+    border-color: var(--teal);
+    color: var(--teal);
+}
+
+.st-key-move_nav [role="radiogroup"] {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 16px;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+/* 12. TABLES */
+
+[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* 13. DIVIDERS */
+
+hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 28px 0;
+}
+
+/* 14. FOOTER */
+
+.move-footer {
+    border-top: 1px solid var(--border);
+    margin-top: 48px;
+    padding-top: 24px;
+    padding-bottom: 12px;
+    color: var(--slate);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.footer-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 5px;
+}
+
+/* 15. RESPONSIVE LAYOUT */
+
+@media (max-width: 768px) {
+    [data-testid="stMainBlockContainer"],
+    .block-container {
+        padding: 1.5rem 1rem;
+    }
+
+    .hero-title {
+        font-size: 30px;
+    }
+
+    .kpi-value {
+        font-size: 28px;
+    }
+
+    .brand-header {
+        padding: 20px;
+    }
+
+    .section-title {
+        font-size: 23px;
+    }
+}
