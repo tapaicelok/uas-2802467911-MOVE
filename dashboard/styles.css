@@ -40,3 +40,118 @@ html,body,[data-testid="stAppViewContainer"], [data-testid="stMarkdownContainer"
 [data-testid="stPlotlyChart"]{background:transparent;border:none;padding:0}
 [data-testid="stWidgetLabel"] p{font-size:12px;font-weight:600;color:var(--navy)}
 @media(max-width:900px){[data-testid="stMainBlockContainer"],.block-container{padding:3rem 1rem 1rem}.move-brand-sub{max-width:none}.move-kpi{min-height:92px;padding:10px}.st-key-move_top{padding:10px}}
+
+/* ==========================================
+   NAVBAR REFINEMENT
+   ========================================== */
+
+/* Navbar size and spacing */
+
+.st-key-move_top {
+    padding: 22px 30px;
+    min-height: 96px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+
+.st-key-move_top [data-testid="stHorizontalBlock"] {
+    align-items: center;
+    gap: 24px;
+}
+
+/* MOVE branding */
+
+.move-brand {
+    gap: 18px;
+    min-height: 60px;
+}
+
+.move-wordmark {
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.move-brand-sub {
+    font-size: 13px;
+    line-height: 1.5;
+    max-width: 230px;
+    font-weight: 500;
+}
+
+/* Navigation menu spacing */
+
+.st-key-move_nav [data-baseweb="button-group"],
+.st-key-move_nav div:has(> button + button) {
+    display: flex;
+    gap: 14px !important;
+}
+
+/* Navigation buttons */
+
+.st-key-move_nav button {
+    min-height: 52px !important;
+    padding: 12px 22px !important;
+    margin: 0 !important;
+    border-radius: 8px !important;
+    font-size: 15px !important;
+    font-weight: 600;
+    background: #203D4D !important;
+    border: 1px solid #385767 !important;
+    color: #E4EFF2 !important;
+}
+
+.st-key-move_nav button p {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+}
+
+/* Active navigation */
+
+.st-key-move_nav button[aria-pressed="true"],
+.st-key-move_nav button[aria-selected="true"],
+.st-key-move_nav button[kind="segmented_controlActive"],
+.st-key-move_nav button[data-testid="stBaseButton-segmented_controlActive"] {
+    background: #267C89 !important;
+    color: #FFFFFF !important;
+    border-color: #78A99B !important;
+}
+
+/* Hover effect */
+
+.st-key-move_nav button:hover {
+    border-color: #78A99B !important;
+    filter: brightness(1.12);
+}
+
+/* Responsive navbar */
+
+@media (max-width: 900px) {
+
+    .st-key-move_top {
+        padding: 16px;
+    }
+
+    .move-wordmark {
+        font-size: 28px;
+    }
+
+    .move-brand-sub {
+        font-size: 11px;
+    }
+
+    .st-key-move_nav button {
+        padding: 10px 12px !important;
+        min-height: 44px !important;
+    }
+
+    .st-key-move_nav button p {
+        font-size: 12px !important;
+    }
+
+    .st-key-move_nav [data-baseweb="button-group"],
+    .st-key-move_nav div:has(> button + button) {
+        gap: 6px !important;
+        flex-wrap: wrap;
+    }
+}
