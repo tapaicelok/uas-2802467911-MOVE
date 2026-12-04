@@ -229,7 +229,6 @@ MOVE merupakan **decision support system**, bukan sistem redistribusi otomatis. 
 ChatGPT digunakan sebagai alat bantu dalam penyusunan dan penjelasan kode Python, debugging, diskusi metode analisis dan visualisasi, pengembangan dashboard Streamlit, pembuatan diagram pipeline, serta dokumentasi GitHub. Contoh permintaan selama pengembangan project (diringkas):
 
 - Membuat notebook dapat dijalankan tanpa akses Google Drive pribadi dan menambahkan automatic data ingestion.
-- Menjelaskan KPI, visualisasi, dan fungsi masing-masing halaman dashboard.
 - Merevisi diagram data pipeline agar lebih rinci dan memenuhi ketentuan UAS.
 
 Output AI disesuaikan dengan struktur project MOVE, termasuk konfigurasi penyimpanan, pemilihan data dashboard, desain navbar, dan dokumentasi repository. Penulis menjalankan dan memeriksa hasil notebook serta melakukan pengujian aplikasi secara bertahap. Seluruh hasil analisis berasal dari dataset Divvy dan pengolahan dalam notebook, bukan data sintetis yang dihasilkan AI. Penulis bertanggung jawab atas kode, hasil, interpretasi, dan klaim yang disampaikan. Disclosure lebih rinci akan dicantumkan pada appendix final report.
