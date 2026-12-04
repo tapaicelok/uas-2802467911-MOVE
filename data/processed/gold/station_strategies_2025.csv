@@ -1,0 +1,5 @@
+quadrant,priority,recommended_strategy
+Critical Pressure,High,Prioritize inventory checks and peak-hour redistribution
+Hidden Imbalance,Medium,Investigate hidden imbalance and apply selective redistribution
+Stable Hub,Routine Monitoring,Maintain service performance and monitor mobility patterns
+Low Pressure,Periodic Review,Review resource allocation and operational efficiency

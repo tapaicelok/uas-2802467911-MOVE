@@ -1,0 +1,4 @@
+source_id,destination_id,source_station,destination_station,distance_km,bikes_moved,budget,hour_timestamp
+CHI00498,CHI00447,Canal St & Madison St,LaSalle St & Jackson Blvd,0.8008833636478634,5,5,2025-11-19 15:00:00
+CHI00498,CHI00447,Canal St & Madison St,LaSalle St & Jackson Blvd,0.8008833636478634,7,10,2025-11-19 15:00:00
+CHI00498,CHI00447,Canal St & Madison St,LaSalle St & Jackson Blvd,0.8008833636478634,7,20,2025-11-19 15:00:00
