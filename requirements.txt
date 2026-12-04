@@ -1,5 +1,36 @@
-streamlit
-pandas
-numpy
-plotly
-pyarrow
+# ==================================================
+# MOVE - Mobility Optimization & Visual Explorer
+# Enterprise Analytics
+# Python Dependencies
+# ==================================================
+
+# --------------------------------------------------
+# 1. Google Colab - Analytics Environment
+# Python 3.13.18
+# --------------------------------------------------
+
+pandas==2.2.3; python_version == "3.13"
+numpy==2.4.6; python_version == "3.13"
+requests==2.32.4; python_version == "3.13"
+joblib==1.6.0; python_version == "3.13"
+geopandas==1.2.0; python_version == "3.13"
+matplotlib==3.10.0; python_version == "3.13"
+seaborn==0.13.2; python_version == "3.13"
+plotly==5.24.1; python_version == "3.13"
+scikit-learn==1.6.1; python_version == "3.13"
+scipy==1.16.3; python_version == "3.13"
+pyarrow==23.0.1; python_version == "3.13"
+
+# --------------------------------------------------
+# 2. Streamlit Cloud - Dashboard Environment
+# Python 3.14.10
+# --------------------------------------------------
+
+streamlit==1.68.0; python_version == "3.14"
+pandas==3.1.2; python_version == "3.14"
+numpy==2.5.5; python_version == "3.14"
+plotly==7.2.0; python_version == "3.14"
+requests==2.34.2; python_version == "3.14"
+
+# Compatibility restriction from deployment logs
+pyarrow<25; python_version == "3.14"
