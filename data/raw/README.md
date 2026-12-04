@@ -22,8 +22,20 @@ All 12 monthly datasets are automatically downloaded
 from the official Divvy data source through the
 Automatic Data Ingestion section of the analysis notebook.
 
-## Reproducibility
+## Data License
 
-Run the analysis notebook with USE_GOOGLE_DRIVE = False
-to download the dataset and initialize the Bronze Layer
-without requiring access to the author's Google Drive.
+The dataset is governed by the Divvy Data License
+Agreement.
+
+Official license:
+https://divvybikes.com/data-license-agreement
+
+The original dataset is not redistributed as a
+stand-alone dataset in this repository.
+
+The complete dataset can be obtained directly from
+the official source using the automated ingestion
+process provided in the analysis notebook.
+
+The data is used for non-commercial academic
+research and business analytics.
